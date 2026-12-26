@@ -1,0 +1,5094 @@
+{
+  "config": {
+    "dataset": "part15",
+    "output": "experiments/local.json",
+    "split": "tune",
+    "root": "artifacts",
+    "sample": true,
+    "url": null,
+    "version": null
+  },
+  "client": {
+    "system": "Darwin",
+    "release": "27.0.0",
+    "version": "Darwin Kernel Version 27.0.0: Tue Aug 11 21:05:48 PDT 2026; root:xnu-13432.1.9~1/RELEASE_ARM64_T6041",
+    "machine": "arm64"
+  },
+  "commit": "8c8f87b557e56cffb22a7232eeaa2dc1b51bd383",
+  "results": {
+    "cosine": {
+      "summary": {
+        "seconds": 0.0003194757083333326,
+        "p5": 0.0,
+        "p10": 0.0,
+        "ap10": 0.0,
+        "f30": 0.0,
+        "quality": 0.0,
+        "median": 0.0003000619999999968,
+        "p95": 0.00046779199999999466,
+        "maximum": 0.0006765000000000104,
+        "failures": 0,
+        "over_limit": 0
+      },
+      "rows": [
+        {
+          "query": "Gothic literature Mary Shelley",
+          "seconds": 0.0006765000000000104,
+          "error": null,
+          "top": [
+            [
+              "17343105",
+              "Derek Attridge"
+            ],
+            [
+              "17344490",
+              "Master of the T\u0159ebo\u0148 Altarpiece"
+            ],
+            [
+              "17342524",
+              "Cowden Clarke"
+            ],
+            [
+              "17325989",
+              "Mary Ann Shadd Cary House"
+            ],
+            [
+              "17340340",
+              "Sharpe, Paley and Austin"
+            ],
+            [
+              "17336267",
+              "Mrs. Mike"
+            ],
+            [
+              "17338337",
+              "Roman Catholic Deanery of Sumy"
+            ],
+            [
+              "17327736",
+              "Home Farm Twins"
+            ],
+            [
+              "17343292",
+              "Master of the Bamberg Altar"
+            ],
+            [
+              "17329031",
+              "The Bird's Nest (house)"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Stonehenge prehistoric monument",
+          "seconds": 0.0001742909999999931,
+          "error": null,
+          "top": [
+            [
+              "17333634",
+              "Cloud County Veterans Memorial"
+            ],
+            [
+              "17348131",
+              "Curti, Campania"
+            ],
+            [
+              "17333398",
+              "Nurocyon"
+            ],
+            [
+              "17336069",
+              "Hallopodidae"
+            ],
+            [
+              "17349031",
+              "Double L Site, RI-958"
+            ],
+            [
+              "17326057",
+              "Capitosaurus"
+            ],
+            [
+              "17346275",
+              "Breezy Hill Site (RI-957)"
+            ],
+            [
+              "17341965",
+              "Pine Hill Archeological Site, RI-655"
+            ],
+            [
+              "17343368",
+              "Castle of Our\u00e9m"
+            ],
+            [
+              "17335369",
+              "Gardiner Pond Shell Midden"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Quantum computing future technology",
+          "seconds": 0.0003641249999999929,
+          "error": null,
+          "top": [
+            [
+              "17337967",
+              "Negativity"
+            ],
+            [
+              "17328563",
+              "Modulating retro-reflector"
+            ],
+            [
+              "17324908",
+              "LongPen"
+            ],
+            [
+              "17324747",
+              "Canada Science and Technology Museum"
+            ],
+            [
+              "17346806",
+              "No Future No Hope"
+            ],
+            [
+              "17341064",
+              "Christopher Snowden"
+            ],
+            [
+              "17346154",
+              "European Tour 1995"
+            ],
+            [
+              "17334301",
+              "Social photography"
+            ],
+            [
+              "17344413",
+              "Harley Parker"
+            ],
+            [
+              "17326006",
+              "Frank Genese"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Wright brothers first flight",
+          "seconds": 0.00024154200000001125,
+          "error": null,
+          "top": [
+            [
+              "17341628",
+              "Wood Brothers"
+            ],
+            [
+              "17336221",
+              "Christopher J. H. Wright"
+            ],
+            [
+              "17341625",
+              "Wood Brothers Racing"
+            ],
+            [
+              "17341962",
+              "Eagle Dynamics"
+            ],
+            [
+              "17341939",
+              "Gloria Coleman"
+            ],
+            [
+              "17339162",
+              "Woman in the Moon (disambiguation)"
+            ],
+            [
+              "17342533",
+              "Richard Liberty"
+            ],
+            [
+              "17330316",
+              "Luis de Florez"
+            ],
+            [
+              "17343593",
+              "Arthur Melmoth Walters"
+            ],
+            [
+              "17330106",
+              "Issoire Iris"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Fossil record paleontology evidence",
+          "seconds": 0.0004170000000000007,
+          "error": null,
+          "top": [
+            [
+              "17325502",
+              "Capetus (amphibian)"
+            ],
+            [
+              "17342159",
+              "Unfair prejudice in United States evidence law"
+            ],
+            [
+              "17336069",
+              "Hallopodidae"
+            ],
+            [
+              "17333398",
+              "Nurocyon"
+            ],
+            [
+              "17349031",
+              "Double L Site, RI-958"
+            ],
+            [
+              "17348690",
+              "Cherry Valley Archeological Site, RI-279"
+            ],
+            [
+              "17328216",
+              "David Rudisha"
+            ],
+            [
+              "17340707",
+              "Pamela Jelimo"
+            ],
+            [
+              "17345041",
+              "Battey\u2013Barden House"
+            ],
+            [
+              "17328254",
+              "Jean Machi"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Nanotechnology materials science",
+          "seconds": 0.00024204199999999787,
+          "error": null,
+          "top": [
+            [
+              "17332858",
+              "Nigel Shadbolt"
+            ],
+            [
+              "17339607",
+              "The Goddess of Ganymede"
+            ],
+            [
+              "17344326",
+              "Omar M. Yaghi"
+            ],
+            [
+              "17334644",
+              "William S. Livingston"
+            ],
+            [
+              "17324747",
+              "Canada Science and Technology Museum"
+            ],
+            [
+              "17334339",
+              "Notre Dame-Siena College of Polomolok"
+            ],
+            [
+              "17337217",
+              "University of Diyala"
+            ],
+            [
+              "17341599",
+              "Administration Building, Carnegie Institution of Washington"
+            ],
+            [
+              "17331056",
+              "Dropship"
+            ],
+            [
+              "17347851",
+              "Sander Gliboff"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Television invention broadcast media",
+          "seconds": 0.00040995800000000193,
+          "error": null,
+          "top": [
+            [
+              "17344973",
+              "The Legend of White Fang"
+            ],
+            [
+              "17338878",
+              "T\u00e9l\u00e9 Match"
+            ],
+            [
+              "17348553",
+              "Norm Marshall"
+            ],
+            [
+              "17327014",
+              "Television Preview"
+            ],
+            [
+              "17344017",
+              "The Fine Arts Society of Indianapolis"
+            ],
+            [
+              "17336029",
+              "Bindass"
+            ],
+            [
+              "17335291",
+              "Kyle Pennington"
+            ],
+            [
+              "17342201",
+              "Jarlath Conroy"
+            ],
+            [
+              "17337247",
+              "Queen of Hearts (TV play)"
+            ],
+            [
+              "17327736",
+              "Home Farm Twins"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Shakespeare plays Elizabethan theatre",
+          "seconds": 0.0003029160000000003,
+          "error": null,
+          "top": [
+            [
+              "17345716",
+              "Melly Still"
+            ],
+            [
+              "17335426",
+              "Bakersfield Community Theatre"
+            ],
+            [
+              "17344978",
+              "Motley Theatre Design Group"
+            ],
+            [
+              "17340421",
+              "Annie Baker"
+            ],
+            [
+              "17342240",
+              "Tim Hatley"
+            ],
+            [
+              "17337367",
+              "Rachel Tucker"
+            ],
+            [
+              "17339162",
+              "Woman in the Moon (disambiguation)"
+            ],
+            [
+              "17328262",
+              "Frank Moher"
+            ],
+            [
+              "17342556",
+              "Howard Bay (designer)"
+            ],
+            [
+              "17329400",
+              "Maggie Cronin"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "DNA double helix discovery",
+          "seconds": 0.0001967920000000012,
+          "error": null,
+          "top": [
+            [
+              "17336491",
+              "Genetic history of the British Isles"
+            ],
+            [
+              "17325841",
+              "9-Aminoacridine"
+            ],
+            [
+              "17339449",
+              "RNA immunoprecipitation chip"
+            ],
+            [
+              "17337829",
+              "AM-905"
+            ],
+            [
+              "17333142",
+              "Gregory Deyermenjian"
+            ],
+            [
+              "17332845",
+              "2590 Mour\u00e3o"
+            ],
+            [
+              "17339151",
+              "Chatham Island (Western Australia)"
+            ],
+            [
+              "17349031",
+              "Double L Site, RI-958"
+            ],
+            [
+              "17330669",
+              "15811 N\u00fcsslein-Volhard"
+            ],
+            [
+              "17330632",
+              "1563 No\u00ebl"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Renaissance architecture Florence Italy",
+          "seconds": 0.00031724999999999115,
+          "error": null,
+          "top": [
+            [
+              "17327513",
+              "Kjellgren Kaminsky Architecture"
+            ],
+            [
+              "17331964",
+              "Lajos Kozma"
+            ],
+            [
+              "17331755",
+              "Pietro Lombardi (wrestler)"
+            ],
+            [
+              "17325072",
+              "National Geographic Institute (Belgium)"
+            ],
+            [
+              "17326006",
+              "Frank Genese"
+            ],
+            [
+              "17346648",
+              "Giuseppina Ronzi de Begnis"
+            ],
+            [
+              "17332544",
+              "General Federation of Women's Clubs Headquarters"
+            ],
+            [
+              "17348676",
+              "Giovanni Giacomazzi"
+            ],
+            [
+              "17330749",
+              "5th Mahratta Light Infantry"
+            ],
+            [
+              "17346764",
+              "Franco Da Dalt"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Renaissance art Leonardo da Vinci",
+          "seconds": 0.00028995799999999294,
+          "error": null,
+          "top": [
+            [
+              "17334608",
+              "John Hilliard (artist)"
+            ],
+            [
+              "17341153",
+              "Artnet"
+            ],
+            [
+              "17325072",
+              "National Geographic Institute (Belgium)"
+            ],
+            [
+              "17347729",
+              "McMaster School"
+            ],
+            [
+              "17332544",
+              "General Federation of Women's Clubs Headquarters"
+            ],
+            [
+              "17344490",
+              "Master of the T\u0159ebo\u0148 Altarpiece"
+            ],
+            [
+              "17338299",
+              "Famulus"
+            ],
+            [
+              "17343938",
+              "The Armory Show (art fair)"
+            ],
+            [
+              "17326815",
+              "The River to River Festival"
+            ],
+            [
+              "17338471",
+              "Art of the Devil"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Viking exploration North America",
+          "seconds": 0.00045791700000000213,
+          "error": null,
+          "top": [
+            [
+              "17325611",
+              "Rexford Orotaloa"
+            ],
+            [
+              "17338717",
+              "Into the Darkness"
+            ],
+            [
+              "17337994",
+              "Amara blanchardi"
+            ],
+            [
+              "17336491",
+              "Genetic history of the British Isles"
+            ],
+            [
+              "17333142",
+              "Gregory Deyermenjian"
+            ],
+            [
+              "17338278",
+              "Brunswick Town Historic District"
+            ],
+            [
+              "17348472",
+              "St. Philip's Church, Brunswick Town"
+            ],
+            [
+              "17346506",
+              "Viva la Vida Tour"
+            ],
+            [
+              "17335028",
+              "Stay a Little Longer"
+            ],
+            [
+              "17328799",
+              "Christ School"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Ballet origins France Russia",
+          "seconds": 0.00033516699999999733,
+          "error": null,
+          "top": [
+            [
+              "17326663",
+              "La sonnambula (Balanchine)"
+            ],
+            [
+              "17341920",
+              "In G Major"
+            ],
+            [
+              "17344167",
+              "Silvia Azzoni"
+            ],
+            [
+              "17328259",
+              "Ondine (ballet)"
+            ],
+            [
+              "17327865",
+              "Vice President of Russia"
+            ],
+            [
+              "17338095",
+              "Nicolas Bodington"
+            ],
+            [
+              "17342112",
+              "Aim\u00e9 Dossche"
+            ],
+            [
+              "17341962",
+              "Eagle Dynamics"
+            ],
+            [
+              "17339114",
+              "Andr\u00e9 Girard (1901\u20131968)"
+            ],
+            [
+              "17339940",
+              "Borovitskaya (Moscow Metro)"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Printing press invention Gutenberg",
+          "seconds": 0.0002766670000000082,
+          "error": null,
+          "top": [
+            [
+              "17345518",
+              "John Chryssavgis"
+            ],
+            [
+              "17343105",
+              "Derek Attridge"
+            ],
+            [
+              "17348735",
+              "Samuel B. Conant House"
+            ],
+            [
+              "17340504",
+              "Cross-stringing"
+            ],
+            [
+              "17340458",
+              "Hand drill (hieroglyph)"
+            ],
+            [
+              "17325600",
+              "St. Charles Convention Center"
+            ],
+            [
+              "17345460",
+              "Tanar of Pellucidar"
+            ],
+            [
+              "17337598",
+              "Gary Beckman"
+            ],
+            [
+              "17337217",
+              "University of Diyala"
+            ],
+            [
+              "17344413",
+              "Harley Parker"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Solar eclipse astronomy observation",
+          "seconds": 0.00020795900000000755,
+          "error": null,
+          "top": [
+            [
+              "17346444",
+              "Harry McCaffery"
+            ],
+            [
+              "17345722",
+              "Jack Gleason"
+            ],
+            [
+              "17330632",
+              "1563 No\u00ebl"
+            ],
+            [
+              "17344141",
+              "Sleeper Sullivan"
+            ],
+            [
+              "17330683",
+              "1608 Mu\u00f1oz"
+            ],
+            [
+              "17330555",
+              "1513 M\u00e1tra"
+            ],
+            [
+              "17332845",
+              "2590 Mour\u00e3o"
+            ],
+            [
+              "17330669",
+              "15811 N\u00fcsslein-Volhard"
+            ],
+            [
+              "17330517",
+              "1466 M\u00fcndleria"
+            ],
+            [
+              "17332831",
+              "2486 Mets\u00e4hovi"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Green Revolution agriculture yield",
+          "seconds": 0.0002942499999999959,
+          "error": null,
+          "top": [
+            [
+              "17344032",
+              "Tonight (France Joli album)"
+            ],
+            [
+              "17340059",
+              "Systematic hierarchical approach for resilient process screening"
+            ],
+            [
+              "17328425",
+              "Viscoplasticity"
+            ],
+            [
+              "17334365",
+              "Anataboshi"
+            ],
+            [
+              "17345579",
+              "Ti Green"
+            ],
+            [
+              "17344668",
+              "Agriculture & New York State Horse Breeding Development Fund"
+            ],
+            [
+              "17327326",
+              "Badway Green"
+            ],
+            [
+              "17330069",
+              "2007 ABC Supply Company A.J. Foyt 225"
+            ],
+            [
+              "17330802",
+              "List of committees of the Northern Ireland Assembly"
+            ],
+            [
+              "17340263",
+              "Esther Sumner Damon"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Great Fire of London 1666",
+          "seconds": 0.0004129590000000044,
+          "error": null,
+          "top": [
+            [
+              "17341636",
+              "Hounslow Chronicle"
+            ],
+            [
+              "17342983",
+              "Allendale Mill"
+            ],
+            [
+              "17333217",
+              "Percy Sladen"
+            ],
+            [
+              "17329496",
+              "Democratic Association"
+            ],
+            [
+              "17328185",
+              "Francis Sibson"
+            ],
+            [
+              "17336439",
+              "George Percy Bargery"
+            ],
+            [
+              "17335456",
+              "The Irish Post"
+            ],
+            [
+              "17345676",
+              "Marcus Beresford (Conservative politician)"
+            ],
+            [
+              "17345871",
+              "Blackwall Buildings"
+            ],
+            [
+              "17327009",
+              "Maryland Route 189"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Robotics automation industry",
+          "seconds": 0.000307332999999993,
+          "error": null,
+          "top": [
+            [
+              "17335195",
+              "Lahore Chamber of Commerce & Industry"
+            ],
+            [
+              "17328792",
+              "Christ School, Bangalore"
+            ],
+            [
+              "17327124",
+              "Vamaj"
+            ],
+            [
+              "17343125",
+              "Anne Rapp"
+            ],
+            [
+              "17328518",
+              "Critical Watch"
+            ],
+            [
+              "17329192",
+              "Haslett (surname)"
+            ],
+            [
+              "17337243",
+              "Kaoru Mfaume"
+            ],
+            [
+              "17341065",
+              "Dave Jenks"
+            ],
+            [
+              "17346319",
+              "Charles Thomas Ireland Jr."
+            ],
+            [
+              "17334928",
+              "Ghukasyan"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Industrial Revolution steam engines",
+          "seconds": 0.0003117079999999939,
+          "error": null,
+          "top": [
+            [
+              "17340960",
+              "Newport Steam Factory"
+            ],
+            [
+              "17337879",
+              "HMS Euphrates (1866)"
+            ],
+            [
+              "17337951",
+              "HMS Crocodile (1867)"
+            ],
+            [
+              "17342983",
+              "Allendale Mill"
+            ],
+            [
+              "17334365",
+              "Anataboshi"
+            ],
+            [
+              "17343497",
+              "Displacer (disambiguation)"
+            ],
+            [
+              "17335944",
+              "Mike Costin"
+            ],
+            [
+              "17346412",
+              "Toyota Corolla (E20)"
+            ],
+            [
+              "17344814",
+              "Heritage Mill, North Chailey"
+            ],
+            [
+              "17346433",
+              "Toyota Corolla (E70)"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Samurai code Bushido Japan",
+          "seconds": 0.0002675830000000018,
+          "error": null,
+          "top": [
+            [
+              "17340422",
+              "TYN"
+            ],
+            [
+              "17348358",
+              "Orihara Station"
+            ],
+            [
+              "17339539",
+              "Kawachi-Mori Station"
+            ],
+            [
+              "17348024",
+              "My\u014dkaku Station"
+            ],
+            [
+              "17333261",
+              "Hoshigaoka Station (Osaka)"
+            ],
+            [
+              "17339481",
+              "Murano Station"
+            ],
+            [
+              "17334666",
+              "12345"
+            ],
+            [
+              "17339489",
+              "K\u014dzu Station (Osaka)"
+            ],
+            [
+              "17339521",
+              "Katanoshi Station"
+            ],
+            [
+              "17348310",
+              "Takezawa Station"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Silk Road trade cultural exchange",
+          "seconds": 0.00046779199999999466,
+          "error": null,
+          "top": [
+            [
+              "17325393",
+              "Silk Stocking Sal"
+            ],
+            [
+              "17339718",
+              "One World Yellow Pages"
+            ],
+            [
+              "17344204",
+              "Maryland Route 182"
+            ],
+            [
+              "17328914",
+              "Confederaci\u00f3n Nacional de Trabajadores (1952)"
+            ],
+            [
+              "17326815",
+              "The River to River Festival"
+            ],
+            [
+              "17327009",
+              "Maryland Route 189"
+            ],
+            [
+              "17335513",
+              "National Catholic Church of America"
+            ],
+            [
+              "17344184",
+              "Long Is the Road (Am\u00e9ricain)"
+            ],
+            [
+              "17343146",
+              "Andrews\u2013Luther Farm"
+            ],
+            [
+              "17330261",
+              "Gifting remittances"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Fossil fuels climate change",
+          "seconds": 0.00029720799999999326,
+          "error": null,
+          "top": [
+            [
+              "17336069",
+              "Hallopodidae"
+            ],
+            [
+              "17342696",
+              "Mounlapamok District"
+            ],
+            [
+              "17335975",
+              "Climate of Argentina"
+            ],
+            [
+              "17326311",
+              "Washington Redhawks"
+            ],
+            [
+              "17347180",
+              "Bob Peirce"
+            ],
+            [
+              "17339243",
+              "Princess Cays"
+            ],
+            [
+              "17326499",
+              "Climate of Ireland"
+            ],
+            [
+              "17325502",
+              "Capetus (amphibian)"
+            ],
+            [
+              "17333398",
+              "Nurocyon"
+            ],
+            [
+              "17344658",
+              "Lake Yoa"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Steam locomotive transportation history",
+          "seconds": 0.00019570800000000277,
+          "error": null,
+          "top": [
+            [
+              "17337951",
+              "HMS Crocodile (1867)"
+            ],
+            [
+              "17337879",
+              "HMS Euphrates (1866)"
+            ],
+            [
+              "17337410",
+              "Milang, South Australia"
+            ],
+            [
+              "17340960",
+              "Newport Steam Factory"
+            ],
+            [
+              "17344441",
+              "First Student Canada"
+            ],
+            [
+              "17346724",
+              "San Joaqu\u00edn de Flores"
+            ],
+            [
+              "17325828",
+              "Ogi, Niigata"
+            ],
+            [
+              "17328710",
+              "Michigan Limestone and Chemical Company"
+            ],
+            [
+              "17344137",
+              "Gwanghui-dong"
+            ],
+            [
+              "17344227",
+              "Hoehyeon-dong"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Mount Everest climbing expeditions",
+          "seconds": 0.0002027919999999933,
+          "error": null,
+          "top": [
+            [
+              "17327838",
+              "List of mountains in China"
+            ],
+            [
+              "17333631",
+              "Percy Sladen Memorial Trust"
+            ],
+            [
+              "17333142",
+              "Gregory Deyermenjian"
+            ],
+            [
+              "17325759",
+              "The Greenwood School (Putney, Vermont)"
+            ],
+            [
+              "17331526",
+              "Garibaldi N\u00e9v\u00e9"
+            ],
+            [
+              "17325121",
+              "Margaret Woodbury Strong"
+            ],
+            [
+              "17337025",
+              "Inamura"
+            ],
+            [
+              "17331490",
+              "Sylvain Saudan"
+            ],
+            [
+              "17334422",
+              "Hayden Mountain"
+            ],
+            [
+              "17338336",
+              "Shire of Glengallan"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        }
+      ],
+      "weights": {},
+      "top10_hits": 0
+    },
+    "bm25": {
+      "summary": {
+        "seconds": 0.00027796541666666685,
+        "p5": 0.0,
+        "p10": 0.0,
+        "ap10": 0.0,
+        "f30": 0.0,
+        "quality": 0.0,
+        "median": 0.0002752089999999985,
+        "p95": 0.000421249999999998,
+        "maximum": 0.00042316700000000207,
+        "failures": 0,
+        "over_limit": 0
+      },
+      "rows": [
+        {
+          "query": "Gothic literature Mary Shelley",
+          "seconds": 0.000277709000000001,
+          "error": null,
+          "top": [
+            [
+              "17344490",
+              "Master of the T\u0159ebo\u0148 Altarpiece"
+            ],
+            [
+              "17327736",
+              "Home Farm Twins"
+            ],
+            [
+              "17328847",
+              "Master of the Imhoff Altar"
+            ],
+            [
+              "17340340",
+              "Sharpe, Paley and Austin"
+            ],
+            [
+              "17338337",
+              "Roman Catholic Deanery of Sumy"
+            ],
+            [
+              "17343105",
+              "Derek Attridge"
+            ],
+            [
+              "17343292",
+              "Master of the Bamberg Altar"
+            ],
+            [
+              "17342057",
+              "Cathedral Basilica of the Assumption, Pelplin"
+            ],
+            [
+              "17327485",
+              "Castle of Leiria"
+            ],
+            [
+              "17337171",
+              "Where Did They Go (album)"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Stonehenge prehistoric monument",
+          "seconds": 0.00012270899999999862,
+          "error": null,
+          "top": [
+            [
+              "17333634",
+              "Cloud County Veterans Memorial"
+            ],
+            [
+              "17348131",
+              "Curti, Campania"
+            ],
+            [
+              "17333398",
+              "Nurocyon"
+            ],
+            [
+              "17336069",
+              "Hallopodidae"
+            ],
+            [
+              "17343368",
+              "Castle of Our\u00e9m"
+            ],
+            [
+              "17326057",
+              "Capitosaurus"
+            ],
+            [
+              "17349031",
+              "Double L Site, RI-958"
+            ],
+            [
+              "17347713",
+              "Matanzas (disambiguation)"
+            ],
+            [
+              "17344968",
+              "Index of Utah-related articles"
+            ],
+            [
+              "17346275",
+              "Breezy Hill Site (RI-957)"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Quantum computing future technology",
+          "seconds": 0.00029495799999999794,
+          "error": null,
+          "top": [
+            [
+              "17328563",
+              "Modulating retro-reflector"
+            ],
+            [
+              "17337967",
+              "Negativity"
+            ],
+            [
+              "17324908",
+              "LongPen"
+            ],
+            [
+              "17344601",
+              "Help"
+            ],
+            [
+              "17341064",
+              "Christopher Snowden"
+            ],
+            [
+              "17326215",
+              "Logical spreadsheet"
+            ],
+            [
+              "17324747",
+              "Canada Science and Technology Museum"
+            ],
+            [
+              "17346806",
+              "No Future No Hope"
+            ],
+            [
+              "17344413",
+              "Harley Parker"
+            ],
+            [
+              "17334301",
+              "Social photography"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Wright brothers first flight",
+          "seconds": 0.00019916600000000062,
+          "error": null,
+          "top": [
+            [
+              "17336221",
+              "Christopher J. H. Wright"
+            ],
+            [
+              "17341628",
+              "Wood Brothers"
+            ],
+            [
+              "17341962",
+              "Eagle Dynamics"
+            ],
+            [
+              "17341939",
+              "Gloria Coleman"
+            ],
+            [
+              "17339162",
+              "Woman in the Moon (disambiguation)"
+            ],
+            [
+              "17341625",
+              "Wood Brothers Racing"
+            ],
+            [
+              "17330316",
+              "Luis de Florez"
+            ],
+            [
+              "17344193",
+              "Keystone NK"
+            ],
+            [
+              "17337830",
+              "Lykes Brothers"
+            ],
+            [
+              "17342533",
+              "Richard Liberty"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Fossil record paleontology evidence",
+          "seconds": 0.00036979200000000767,
+          "error": null,
+          "top": [
+            [
+              "17325502",
+              "Capetus (amphibian)"
+            ],
+            [
+              "17336069",
+              "Hallopodidae"
+            ],
+            [
+              "17333398",
+              "Nurocyon"
+            ],
+            [
+              "17342159",
+              "Unfair prejudice in United States evidence law"
+            ],
+            [
+              "17342884",
+              "Berthold Landauer"
+            ],
+            [
+              "17347033",
+              "Haakon Arntzen"
+            ],
+            [
+              "17325776",
+              "Acheloma"
+            ],
+            [
+              "17327032",
+              "Chaff on the Wind"
+            ],
+            [
+              "17343069",
+              "Allenville Mill Storehouse"
+            ],
+            [
+              "17349031",
+              "Double L Site, RI-958"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Nanotechnology materials science",
+          "seconds": 0.0004070000000000046,
+          "error": null,
+          "top": [
+            [
+              "17344326",
+              "Omar M. Yaghi"
+            ],
+            [
+              "17341599",
+              "Administration Building, Carnegie Institution of Washington"
+            ],
+            [
+              "17327644",
+              "Open textbook"
+            ],
+            [
+              "17343505",
+              "AuthorAID"
+            ],
+            [
+              "17326228",
+              "History of structural engineering"
+            ],
+            [
+              "17335075",
+              "James Ford Bell Library"
+            ],
+            [
+              "17334339",
+              "Notre Dame-Siena College of Polomolok"
+            ],
+            [
+              "17332858",
+              "Nigel Shadbolt"
+            ],
+            [
+              "17339607",
+              "The Goddess of Ganymede"
+            ],
+            [
+              "17337217",
+              "University of Diyala"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Television invention broadcast media",
+          "seconds": 0.00034779199999999955,
+          "error": null,
+          "top": [
+            [
+              "17348553",
+              "Norm Marshall"
+            ],
+            [
+              "17336029",
+              "Bindass"
+            ],
+            [
+              "17344973",
+              "The Legend of White Fang"
+            ],
+            [
+              "17338878",
+              "T\u00e9l\u00e9 Match"
+            ],
+            [
+              "17328313",
+              "Vivi Zigler"
+            ],
+            [
+              "17342055",
+              "The Misfit (TV series)"
+            ],
+            [
+              "17337570",
+              "Tinopolis"
+            ],
+            [
+              "17343940",
+              "Querida enemiga"
+            ],
+            [
+              "17325491",
+              "See You, See Me"
+            ],
+            [
+              "17327736",
+              "Home Farm Twins"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Shakespeare plays Elizabethan theatre",
+          "seconds": 0.000272708999999996,
+          "error": null,
+          "top": [
+            [
+              "17345716",
+              "Melly Still"
+            ],
+            [
+              "17344978",
+              "Motley Theatre Design Group"
+            ],
+            [
+              "17328262",
+              "Frank Moher"
+            ],
+            [
+              "17340421",
+              "Annie Baker"
+            ],
+            [
+              "17342240",
+              "Tim Hatley"
+            ],
+            [
+              "17335426",
+              "Bakersfield Community Theatre"
+            ],
+            [
+              "17342556",
+              "Howard Bay (designer)"
+            ],
+            [
+              "17337367",
+              "Rachel Tucker"
+            ],
+            [
+              "17339162",
+              "Woman in the Moon (disambiguation)"
+            ],
+            [
+              "17343198",
+              "Folger"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "DNA double helix discovery",
+          "seconds": 0.00018020900000000062,
+          "error": null,
+          "top": [
+            [
+              "17336491",
+              "Genetic history of the British Isles"
+            ],
+            [
+              "17339449",
+              "RNA immunoprecipitation chip"
+            ],
+            [
+              "17332845",
+              "2590 Mour\u00e3o"
+            ],
+            [
+              "17325841",
+              "9-Aminoacridine"
+            ],
+            [
+              "17333142",
+              "Gregory Deyermenjian"
+            ],
+            [
+              "17337829",
+              "AM-905"
+            ],
+            [
+              "17330669",
+              "15811 N\u00fcsslein-Volhard"
+            ],
+            [
+              "17330517",
+              "1466 M\u00fcndleria"
+            ],
+            [
+              "17339151",
+              "Chatham Island (Western Australia)"
+            ],
+            [
+              "17330555",
+              "1513 M\u00e1tra"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Renaissance architecture Florence Italy",
+          "seconds": 0.0002977499999999994,
+          "error": null,
+          "top": [
+            [
+              "17331964",
+              "Lajos Kozma"
+            ],
+            [
+              "17346648",
+              "Giuseppina Ronzi de Begnis"
+            ],
+            [
+              "17338406",
+              "Carlo Scorza"
+            ],
+            [
+              "17332544",
+              "General Federation of Women's Clubs Headquarters"
+            ],
+            [
+              "17344778",
+              "Jonel Perlea"
+            ],
+            [
+              "17348427",
+              "Thomas W. Hyde"
+            ],
+            [
+              "17327513",
+              "Kjellgren Kaminsky Architecture"
+            ],
+            [
+              "17325072",
+              "National Geographic Institute (Belgium)"
+            ],
+            [
+              "17329360",
+              "Paola Fantato"
+            ],
+            [
+              "17331755",
+              "Pietro Lombardi (wrestler)"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Renaissance art Leonardo da Vinci",
+          "seconds": 0.0002879580000000048,
+          "error": null,
+          "top": [
+            [
+              "17338299",
+              "Famulus"
+            ],
+            [
+              "17347729",
+              "McMaster School"
+            ],
+            [
+              "17334608",
+              "John Hilliard (artist)"
+            ],
+            [
+              "17332544",
+              "General Federation of Women's Clubs Headquarters"
+            ],
+            [
+              "17325072",
+              "National Geographic Institute (Belgium)"
+            ],
+            [
+              "17341153",
+              "Artnet"
+            ],
+            [
+              "17334863",
+              "List of University of Pittsburgh buildings"
+            ],
+            [
+              "17341618",
+              "Perlachturm"
+            ],
+            [
+              "17343938",
+              "The Armory Show (art fair)"
+            ],
+            [
+              "17344490",
+              "Master of the T\u0159ebo\u0148 Altarpiece"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Viking exploration North America",
+          "seconds": 0.00042316700000000207,
+          "error": null,
+          "top": [
+            [
+              "17333142",
+              "Gregory Deyermenjian"
+            ],
+            [
+              "17336491",
+              "Genetic history of the British Isles"
+            ],
+            [
+              "17337994",
+              "Amara blanchardi"
+            ],
+            [
+              "17325611",
+              "Rexford Orotaloa"
+            ],
+            [
+              "17334860",
+              "Pilgrim Lutheran School, Chicago"
+            ],
+            [
+              "17338717",
+              "Into the Darkness"
+            ],
+            [
+              "17335512",
+              "James Ford Bell Lecture"
+            ],
+            [
+              "17346506",
+              "Viva la Vida Tour"
+            ],
+            [
+              "17325989",
+              "Mary Ann Shadd Cary House"
+            ],
+            [
+              "17346563",
+              "Toyota Corolla (E80)"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Ballet origins France Russia",
+          "seconds": 0.0002930000000000016,
+          "error": null,
+          "top": [
+            [
+              "17344167",
+              "Silvia Azzoni"
+            ],
+            [
+              "17329235",
+              "Tame bear"
+            ],
+            [
+              "17328259",
+              "Ondine (ballet)"
+            ],
+            [
+              "17341920",
+              "In G Major"
+            ],
+            [
+              "17326663",
+              "La sonnambula (Balanchine)"
+            ],
+            [
+              "17343506",
+              "Ill Chemistry"
+            ],
+            [
+              "17326023",
+              "International Arctic Buoy Program"
+            ],
+            [
+              "17327865",
+              "Vice President of Russia"
+            ],
+            [
+              "17341962",
+              "Eagle Dynamics"
+            ],
+            [
+              "17334862",
+              "Karl Ludwig von Phull"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Printing press invention Gutenberg",
+          "seconds": 0.0002577920000000067,
+          "error": null,
+          "top": [
+            [
+              "17345518",
+              "John Chryssavgis"
+            ],
+            [
+              "17340504",
+              "Cross-stringing"
+            ],
+            [
+              "17345460",
+              "Tanar of Pellucidar"
+            ],
+            [
+              "17340458",
+              "Hand drill (hieroglyph)"
+            ],
+            [
+              "17343105",
+              "Derek Attridge"
+            ],
+            [
+              "17337217",
+              "University of Diyala"
+            ],
+            [
+              "17348735",
+              "Samuel B. Conant House"
+            ],
+            [
+              "17325600",
+              "St. Charles Convention Center"
+            ],
+            [
+              "17344413",
+              "Harley Parker"
+            ],
+            [
+              "17337598",
+              "Gary Beckman"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Solar eclipse astronomy observation",
+          "seconds": 0.00019812499999999345,
+          "error": null,
+          "top": [
+            [
+              "17330683",
+              "1608 Mu\u00f1oz"
+            ],
+            [
+              "17332845",
+              "2590 Mour\u00e3o"
+            ],
+            [
+              "17346444",
+              "Harry McCaffery"
+            ],
+            [
+              "17345722",
+              "Jack Gleason"
+            ],
+            [
+              "17344141",
+              "Sleeper Sullivan"
+            ],
+            [
+              "17330555",
+              "1513 M\u00e1tra"
+            ],
+            [
+              "17330632",
+              "1563 No\u00ebl"
+            ],
+            [
+              "17330669",
+              "15811 N\u00fcsslein-Volhard"
+            ],
+            [
+              "17330517",
+              "1466 M\u00fcndleria"
+            ],
+            [
+              "17332831",
+              "2486 Mets\u00e4hovi"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Green Revolution agriculture yield",
+          "seconds": 0.0002953750000000005,
+          "error": null,
+          "top": [
+            [
+              "17328425",
+              "Viscoplasticity"
+            ],
+            [
+              "17340059",
+              "Systematic hierarchical approach for resilient process screening"
+            ],
+            [
+              "17334365",
+              "Anataboshi"
+            ],
+            [
+              "17344668",
+              "Agriculture & New York State Horse Breeding Development Fund"
+            ],
+            [
+              "17330802",
+              "List of committees of the Northern Ireland Assembly"
+            ],
+            [
+              "17344032",
+              "Tonight (France Joli album)"
+            ],
+            [
+              "17338276",
+              "Greeks in Austria"
+            ],
+            [
+              "17330069",
+              "2007 ABC Supply Company A.J. Foyt 225"
+            ],
+            [
+              "17340263",
+              "Esther Sumner Damon"
+            ],
+            [
+              "17329428",
+              "Conanicut Battery"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Great Fire of London 1666",
+          "seconds": 0.000396582999999992,
+          "error": null,
+          "top": [
+            [
+              "17335456",
+              "The Irish Post"
+            ],
+            [
+              "17345871",
+              "Blackwall Buildings"
+            ],
+            [
+              "17345959",
+              "Pontus Norgren"
+            ],
+            [
+              "17339732",
+              "Spud gun"
+            ],
+            [
+              "17327032",
+              "Chaff on the Wind"
+            ],
+            [
+              "17338823",
+              "Eric Kennington"
+            ],
+            [
+              "17328928",
+              "Spanish cruiser Isla de Luz\u00f3n"
+            ],
+            [
+              "17345518",
+              "John Chryssavgis"
+            ],
+            [
+              "17339014",
+              "Nightmare Creatures II"
+            ],
+            [
+              "17342983",
+              "Allendale Mill"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Robotics automation industry",
+          "seconds": 0.00019312500000000232,
+          "error": null,
+          "top": [
+            [
+              "17335195",
+              "Lahore Chamber of Commerce & Industry"
+            ],
+            [
+              "17328792",
+              "Christ School, Bangalore"
+            ],
+            [
+              "17327124",
+              "Vamaj"
+            ],
+            [
+              "17329192",
+              "Haslett (surname)"
+            ],
+            [
+              "17343125",
+              "Anne Rapp"
+            ],
+            [
+              "17328518",
+              "Critical Watch"
+            ],
+            [
+              "17340385",
+              "Oscar Wergeland"
+            ],
+            [
+              "17334928",
+              "Ghukasyan"
+            ],
+            [
+              "17341065",
+              "Dave Jenks"
+            ],
+            [
+              "17337243",
+              "Kaoru Mfaume"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Industrial Revolution steam engines",
+          "seconds": 0.00024354199999999937,
+          "error": null,
+          "top": [
+            [
+              "17340960",
+              "Newport Steam Factory"
+            ],
+            [
+              "17337879",
+              "HMS Euphrates (1866)"
+            ],
+            [
+              "17344814",
+              "Heritage Mill, North Chailey"
+            ],
+            [
+              "17337951",
+              "HMS Crocodile (1867)"
+            ],
+            [
+              "17334365",
+              "Anataboshi"
+            ],
+            [
+              "17346412",
+              "Toyota Corolla (E20)"
+            ],
+            [
+              "17343497",
+              "Displacer (disambiguation)"
+            ],
+            [
+              "17335944",
+              "Mike Costin"
+            ],
+            [
+              "17325828",
+              "Ogi, Niigata"
+            ],
+            [
+              "17342983",
+              "Allendale Mill"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Samurai code Bushido Japan",
+          "seconds": 0.00024349999999999372,
+          "error": null,
+          "top": [
+            [
+              "17333581",
+              "Variations of Australian rules football"
+            ],
+            [
+              "17347567",
+              "Issie"
+            ],
+            [
+              "17340422",
+              "TYN"
+            ],
+            [
+              "17334666",
+              "12345"
+            ],
+            [
+              "17327124",
+              "Vamaj"
+            ],
+            [
+              "17332785",
+              "WaveMaker"
+            ],
+            [
+              "17348358",
+              "Orihara Station"
+            ],
+            [
+              "17348024",
+              "My\u014dkaku Station"
+            ],
+            [
+              "17339539",
+              "Kawachi-Mori Station"
+            ],
+            [
+              "17348310",
+              "Takezawa Station"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Silk Road trade cultural exchange",
+          "seconds": 0.000421249999999998,
+          "error": null,
+          "top": [
+            [
+              "17325393",
+              "Silk Stocking Sal"
+            ],
+            [
+              "17335075",
+              "James Ford Bell Library"
+            ],
+            [
+              "17335512",
+              "James Ford Bell Lecture"
+            ],
+            [
+              "17330261",
+              "Gifting remittances"
+            ],
+            [
+              "17344685",
+              "1977\u201378 Boston Celtics season"
+            ],
+            [
+              "17328104",
+              "Dabhol"
+            ],
+            [
+              "17346636",
+              "Jeong-dong"
+            ],
+            [
+              "17328914",
+              "Confederaci\u00f3n Nacional de Trabajadores (1952)"
+            ],
+            [
+              "17339718",
+              "One World Yellow Pages"
+            ],
+            [
+              "17326815",
+              "The River to River Festival"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Fossil fuels climate change",
+          "seconds": 0.0002554170000000078,
+          "error": null,
+          "top": [
+            [
+              "17344658",
+              "Lake Yoa"
+            ],
+            [
+              "17347180",
+              "Bob Peirce"
+            ],
+            [
+              "17335975",
+              "Climate of Argentina"
+            ],
+            [
+              "17326499",
+              "Climate of Ireland"
+            ],
+            [
+              "17336069",
+              "Hallopodidae"
+            ],
+            [
+              "17341778",
+              "C. Maxwell Stanley"
+            ],
+            [
+              "17341892",
+              "Stanley Center for Peace and Security"
+            ],
+            [
+              "17342696",
+              "Mounlapamok District"
+            ],
+            [
+              "17325502",
+              "Capetus (amphibian)"
+            ],
+            [
+              "17333398",
+              "Nurocyon"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Steam locomotive transportation history",
+          "seconds": 0.00016191699999999754,
+          "error": null,
+          "top": [
+            [
+              "17325828",
+              "Ogi, Niigata"
+            ],
+            [
+              "17328710",
+              "Michigan Limestone and Chemical Company"
+            ],
+            [
+              "17337410",
+              "Milang, South Australia"
+            ],
+            [
+              "17337951",
+              "HMS Crocodile (1867)"
+            ],
+            [
+              "17337879",
+              "HMS Euphrates (1866)"
+            ],
+            [
+              "17340960",
+              "Newport Steam Factory"
+            ],
+            [
+              "17346724",
+              "San Joaqu\u00edn de Flores"
+            ],
+            [
+              "17344441",
+              "First Student Canada"
+            ],
+            [
+              "17340112",
+              "Selke"
+            ],
+            [
+              "17344137",
+              "Gwanghui-dong"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Mount Everest climbing expeditions",
+          "seconds": 0.0002306249999999982,
+          "error": null,
+          "top": [
+            [
+              "17327838",
+              "List of mountains in China"
+            ],
+            [
+              "17333631",
+              "Percy Sladen Memorial Trust"
+            ],
+            [
+              "17333142",
+              "Gregory Deyermenjian"
+            ],
+            [
+              "17325759",
+              "The Greenwood School (Putney, Vermont)"
+            ],
+            [
+              "17334422",
+              "Hayden Mountain"
+            ],
+            [
+              "17335649",
+              "Nikolai Korzhenevskiy"
+            ],
+            [
+              "17338336",
+              "Shire of Glengallan"
+            ],
+            [
+              "17337025",
+              "Inamura"
+            ],
+            [
+              "17331526",
+              "Garibaldi N\u00e9v\u00e9"
+            ],
+            [
+              "17331490",
+              "Sylvain Saudan"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        }
+      ],
+      "weights": {},
+      "top10_hits": 0
+    },
+    "title": {
+      "summary": {
+        "seconds": 0.0003379530833333329,
+        "p5": 0.0,
+        "p10": 0.0,
+        "ap10": 0.0,
+        "f30": 0.0,
+        "quality": 0.0,
+        "median": 0.00031289549999999333,
+        "p95": 0.0005375829999999804,
+        "maximum": 0.0006932500000000064,
+        "failures": 0,
+        "over_limit": 0
+      },
+      "rows": [
+        {
+          "query": "Gothic literature Mary Shelley",
+          "seconds": 0.00038133300000001147,
+          "error": null,
+          "top": [
+            [
+              "17344490",
+              "Master of the T\u0159ebo\u0148 Altarpiece"
+            ],
+            [
+              "17327736",
+              "Home Farm Twins"
+            ],
+            [
+              "17328847",
+              "Master of the Imhoff Altar"
+            ],
+            [
+              "17340340",
+              "Sharpe, Paley and Austin"
+            ],
+            [
+              "17325989",
+              "Mary Ann Shadd Cary House"
+            ],
+            [
+              "17338337",
+              "Roman Catholic Deanery of Sumy"
+            ],
+            [
+              "17343105",
+              "Derek Attridge"
+            ],
+            [
+              "17343292",
+              "Master of the Bamberg Altar"
+            ],
+            [
+              "17342057",
+              "Cathedral Basilica of the Assumption, Pelplin"
+            ],
+            [
+              "17327485",
+              "Castle of Leiria"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Stonehenge prehistoric monument",
+          "seconds": 0.00012616700000001035,
+          "error": null,
+          "top": [
+            [
+              "17333634",
+              "Cloud County Veterans Memorial"
+            ],
+            [
+              "17348131",
+              "Curti, Campania"
+            ],
+            [
+              "17333398",
+              "Nurocyon"
+            ],
+            [
+              "17336069",
+              "Hallopodidae"
+            ],
+            [
+              "17343368",
+              "Castle of Our\u00e9m"
+            ],
+            [
+              "17326057",
+              "Capitosaurus"
+            ],
+            [
+              "17349031",
+              "Double L Site, RI-958"
+            ],
+            [
+              "17347713",
+              "Matanzas (disambiguation)"
+            ],
+            [
+              "17344968",
+              "Index of Utah-related articles"
+            ],
+            [
+              "17346275",
+              "Breezy Hill Site (RI-957)"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Quantum computing future technology",
+          "seconds": 0.00037687499999999874,
+          "error": null,
+          "top": [
+            [
+              "17328563",
+              "Modulating retro-reflector"
+            ],
+            [
+              "17337967",
+              "Negativity"
+            ],
+            [
+              "17324747",
+              "Canada Science and Technology Museum"
+            ],
+            [
+              "17346806",
+              "No Future No Hope"
+            ],
+            [
+              "17324908",
+              "LongPen"
+            ],
+            [
+              "17344601",
+              "Help"
+            ],
+            [
+              "17344170",
+              "Beautiful Future"
+            ],
+            [
+              "17341064",
+              "Christopher Snowden"
+            ],
+            [
+              "17326215",
+              "Logical spreadsheet"
+            ],
+            [
+              "17344413",
+              "Harley Parker"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Wright brothers first flight",
+          "seconds": 0.0002729160000000119,
+          "error": null,
+          "top": [
+            [
+              "17336221",
+              "Christopher J. H. Wright"
+            ],
+            [
+              "17341628",
+              "Wood Brothers"
+            ],
+            [
+              "17341625",
+              "Wood Brothers Racing"
+            ],
+            [
+              "17337830",
+              "Lykes Brothers"
+            ],
+            [
+              "17341962",
+              "Eagle Dynamics"
+            ],
+            [
+              "17341939",
+              "Gloria Coleman"
+            ],
+            [
+              "17339162",
+              "Woman in the Moon (disambiguation)"
+            ],
+            [
+              "17330316",
+              "Luis de Florez"
+            ],
+            [
+              "17344193",
+              "Keystone NK"
+            ],
+            [
+              "17342533",
+              "Richard Liberty"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Fossil record paleontology evidence",
+          "seconds": 0.0004420830000000098,
+          "error": null,
+          "top": [
+            [
+              "17325502",
+              "Capetus (amphibian)"
+            ],
+            [
+              "17342159",
+              "Unfair prejudice in United States evidence law"
+            ],
+            [
+              "17336069",
+              "Hallopodidae"
+            ],
+            [
+              "17333398",
+              "Nurocyon"
+            ],
+            [
+              "17342884",
+              "Berthold Landauer"
+            ],
+            [
+              "17347033",
+              "Haakon Arntzen"
+            ],
+            [
+              "17334584",
+              "George Butler (record producer)"
+            ],
+            [
+              "17325776",
+              "Acheloma"
+            ],
+            [
+              "17327032",
+              "Chaff on the Wind"
+            ],
+            [
+              "17343069",
+              "Allenville Mill Storehouse"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Nanotechnology materials science",
+          "seconds": 0.00025458400000000214,
+          "error": null,
+          "top": [
+            [
+              "17344326",
+              "Omar M. Yaghi"
+            ],
+            [
+              "17341599",
+              "Administration Building, Carnegie Institution of Washington"
+            ],
+            [
+              "17324747",
+              "Canada Science and Technology Museum"
+            ],
+            [
+              "17337921",
+              "D. J. Sindh Government Science College"
+            ],
+            [
+              "17327644",
+              "Open textbook"
+            ],
+            [
+              "17343505",
+              "AuthorAID"
+            ],
+            [
+              "17326228",
+              "History of structural engineering"
+            ],
+            [
+              "17335075",
+              "James Ford Bell Library"
+            ],
+            [
+              "17334339",
+              "Notre Dame-Siena College of Polomolok"
+            ],
+            [
+              "17332858",
+              "Nigel Shadbolt"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Television invention broadcast media",
+          "seconds": 0.0003895839999999984,
+          "error": null,
+          "top": [
+            [
+              "17348553",
+              "Norm Marshall"
+            ],
+            [
+              "17336029",
+              "Bindass"
+            ],
+            [
+              "17344973",
+              "The Legend of White Fang"
+            ],
+            [
+              "17338878",
+              "T\u00e9l\u00e9 Match"
+            ],
+            [
+              "17328313",
+              "Vivi Zigler"
+            ],
+            [
+              "17342055",
+              "The Misfit (TV series)"
+            ],
+            [
+              "17337570",
+              "Tinopolis"
+            ],
+            [
+              "17343940",
+              "Querida enemiga"
+            ],
+            [
+              "17325491",
+              "See You, See Me"
+            ],
+            [
+              "17327736",
+              "Home Farm Twins"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Shakespeare plays Elizabethan theatre",
+          "seconds": 0.0003314999999999846,
+          "error": null,
+          "top": [
+            [
+              "17344978",
+              "Motley Theatre Design Group"
+            ],
+            [
+              "17345716",
+              "Melly Still"
+            ],
+            [
+              "17335426",
+              "Bakersfield Community Theatre"
+            ],
+            [
+              "17328262",
+              "Frank Moher"
+            ],
+            [
+              "17340421",
+              "Annie Baker"
+            ],
+            [
+              "17342240",
+              "Tim Hatley"
+            ],
+            [
+              "17342556",
+              "Howard Bay (designer)"
+            ],
+            [
+              "17337367",
+              "Rachel Tucker"
+            ],
+            [
+              "17339162",
+              "Woman in the Moon (disambiguation)"
+            ],
+            [
+              "17343198",
+              "Folger"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "DNA double helix discovery",
+          "seconds": 0.00022837500000000288,
+          "error": null,
+          "top": [
+            [
+              "17336491",
+              "Genetic history of the British Isles"
+            ],
+            [
+              "17339449",
+              "RNA immunoprecipitation chip"
+            ],
+            [
+              "17332845",
+              "2590 Mour\u00e3o"
+            ],
+            [
+              "17325841",
+              "9-Aminoacridine"
+            ],
+            [
+              "17349031",
+              "Double L Site, RI-958"
+            ],
+            [
+              "17333142",
+              "Gregory Deyermenjian"
+            ],
+            [
+              "17337829",
+              "AM-905"
+            ],
+            [
+              "17330669",
+              "15811 N\u00fcsslein-Volhard"
+            ],
+            [
+              "17330517",
+              "1466 M\u00fcndleria"
+            ],
+            [
+              "17339151",
+              "Chatham Island (Western Australia)"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Renaissance architecture Florence Italy",
+          "seconds": 0.0003738329999999901,
+          "error": null,
+          "top": [
+            [
+              "17331964",
+              "Lajos Kozma"
+            ],
+            [
+              "17346648",
+              "Giuseppina Ronzi de Begnis"
+            ],
+            [
+              "17338406",
+              "Carlo Scorza"
+            ],
+            [
+              "17327513",
+              "Kjellgren Kaminsky Architecture"
+            ],
+            [
+              "17332544",
+              "General Federation of Women's Clubs Headquarters"
+            ],
+            [
+              "17344778",
+              "Jonel Perlea"
+            ],
+            [
+              "17326841",
+              "Palmerston-Little Italy"
+            ],
+            [
+              "17348427",
+              "Thomas W. Hyde"
+            ],
+            [
+              "17325072",
+              "National Geographic Institute (Belgium)"
+            ],
+            [
+              "17329360",
+              "Paola Fantato"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Renaissance art Leonardo da Vinci",
+          "seconds": 0.0003155410000000025,
+          "error": null,
+          "top": [
+            [
+              "17338299",
+              "Famulus"
+            ],
+            [
+              "17347729",
+              "McMaster School"
+            ],
+            [
+              "17334608",
+              "John Hilliard (artist)"
+            ],
+            [
+              "17332544",
+              "General Federation of Women's Clubs Headquarters"
+            ],
+            [
+              "17343938",
+              "The Armory Show (art fair)"
+            ],
+            [
+              "17338471",
+              "Art of the Devil"
+            ],
+            [
+              "17325072",
+              "National Geographic Institute (Belgium)"
+            ],
+            [
+              "17341153",
+              "Artnet"
+            ],
+            [
+              "17334863",
+              "List of University of Pittsburgh buildings"
+            ],
+            [
+              "17341618",
+              "Perlachturm"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Viking exploration North America",
+          "seconds": 0.0006932500000000064,
+          "error": null,
+          "top": [
+            [
+              "17333142",
+              "Gregory Deyermenjian"
+            ],
+            [
+              "17336491",
+              "Genetic history of the British Isles"
+            ],
+            [
+              "17337994",
+              "Amara blanchardi"
+            ],
+            [
+              "17325611",
+              "Rexford Orotaloa"
+            ],
+            [
+              "17334860",
+              "Pilgrim Lutheran School, Chicago"
+            ],
+            [
+              "17338717",
+              "Into the Darkness"
+            ],
+            [
+              "17335512",
+              "James Ford Bell Lecture"
+            ],
+            [
+              "17346506",
+              "Viva la Vida Tour"
+            ],
+            [
+              "17325989",
+              "Mary Ann Shadd Cary House"
+            ],
+            [
+              "17346563",
+              "Toyota Corolla (E80)"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Ballet origins France Russia",
+          "seconds": 0.0005375829999999804,
+          "error": null,
+          "top": [
+            [
+              "17344167",
+              "Silvia Azzoni"
+            ],
+            [
+              "17328259",
+              "Ondine (ballet)"
+            ],
+            [
+              "17329235",
+              "Tame bear"
+            ],
+            [
+              "17327865",
+              "Vice President of Russia"
+            ],
+            [
+              "17341920",
+              "In G Major"
+            ],
+            [
+              "17326663",
+              "La sonnambula (Balanchine)"
+            ],
+            [
+              "17343506",
+              "Ill Chemistry"
+            ],
+            [
+              "17344032",
+              "Tonight (France Joli album)"
+            ],
+            [
+              "17332275",
+              "List of number-one singles of 1956 (France)"
+            ],
+            [
+              "17326023",
+              "International Arctic Buoy Program"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Printing press invention Gutenberg",
+          "seconds": 0.00031024999999998415,
+          "error": null,
+          "top": [
+            [
+              "17345518",
+              "John Chryssavgis"
+            ],
+            [
+              "17340504",
+              "Cross-stringing"
+            ],
+            [
+              "17345460",
+              "Tanar of Pellucidar"
+            ],
+            [
+              "17340458",
+              "Hand drill (hieroglyph)"
+            ],
+            [
+              "17343105",
+              "Derek Attridge"
+            ],
+            [
+              "17337217",
+              "University of Diyala"
+            ],
+            [
+              "17348735",
+              "Samuel B. Conant House"
+            ],
+            [
+              "17325600",
+              "St. Charles Convention Center"
+            ],
+            [
+              "17344413",
+              "Harley Parker"
+            ],
+            [
+              "17337598",
+              "Gary Beckman"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Solar eclipse astronomy observation",
+          "seconds": 0.00020724999999999216,
+          "error": null,
+          "top": [
+            [
+              "17330683",
+              "1608 Mu\u00f1oz"
+            ],
+            [
+              "17332845",
+              "2590 Mour\u00e3o"
+            ],
+            [
+              "17346444",
+              "Harry McCaffery"
+            ],
+            [
+              "17345722",
+              "Jack Gleason"
+            ],
+            [
+              "17344141",
+              "Sleeper Sullivan"
+            ],
+            [
+              "17330555",
+              "1513 M\u00e1tra"
+            ],
+            [
+              "17330632",
+              "1563 No\u00ebl"
+            ],
+            [
+              "17330669",
+              "15811 N\u00fcsslein-Volhard"
+            ],
+            [
+              "17330517",
+              "1466 M\u00fcndleria"
+            ],
+            [
+              "17332831",
+              "2486 Mets\u00e4hovi"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Green Revolution agriculture yield",
+          "seconds": 0.00040945800000000143,
+          "error": null,
+          "top": [
+            [
+              "17344668",
+              "Agriculture & New York State Horse Breeding Development Fund"
+            ],
+            [
+              "17328425",
+              "Viscoplasticity"
+            ],
+            [
+              "17345579",
+              "Ti Green"
+            ],
+            [
+              "17327326",
+              "Badway Green"
+            ],
+            [
+              "17340059",
+              "Systematic hierarchical approach for resilient process screening"
+            ],
+            [
+              "17334365",
+              "Anataboshi"
+            ],
+            [
+              "17347452",
+              "Green\u2013Davies\u2013Mingos rules"
+            ],
+            [
+              "17330802",
+              "List of committees of the Northern Ireland Assembly"
+            ],
+            [
+              "17344032",
+              "Tonight (France Joli album)"
+            ],
+            [
+              "17338276",
+              "Greeks in Austria"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Great Fire of London 1666",
+          "seconds": 0.00043283300000002134,
+          "error": null,
+          "top": [
+            [
+              "17335456",
+              "The Irish Post"
+            ],
+            [
+              "17345871",
+              "Blackwall Buildings"
+            ],
+            [
+              "17345959",
+              "Pontus Norgren"
+            ],
+            [
+              "17339732",
+              "Spud gun"
+            ],
+            [
+              "17327032",
+              "Chaff on the Wind"
+            ],
+            [
+              "17338823",
+              "Eric Kennington"
+            ],
+            [
+              "17328928",
+              "Spanish cruiser Isla de Luz\u00f3n"
+            ],
+            [
+              "17345518",
+              "John Chryssavgis"
+            ],
+            [
+              "17325025",
+              "Great Observatories Origins Deep Survey"
+            ],
+            [
+              "17339014",
+              "Nightmare Creatures II"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Robotics automation industry",
+          "seconds": 0.0002431669999999886,
+          "error": null,
+          "top": [
+            [
+              "17335195",
+              "Lahore Chamber of Commerce & Industry"
+            ],
+            [
+              "17328792",
+              "Christ School, Bangalore"
+            ],
+            [
+              "17327124",
+              "Vamaj"
+            ],
+            [
+              "17329192",
+              "Haslett (surname)"
+            ],
+            [
+              "17343125",
+              "Anne Rapp"
+            ],
+            [
+              "17328518",
+              "Critical Watch"
+            ],
+            [
+              "17340385",
+              "Oscar Wergeland"
+            ],
+            [
+              "17334928",
+              "Ghukasyan"
+            ],
+            [
+              "17341065",
+              "Dave Jenks"
+            ],
+            [
+              "17337243",
+              "Kaoru Mfaume"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Industrial Revolution steam engines",
+          "seconds": 0.000306541999999993,
+          "error": null,
+          "top": [
+            [
+              "17340960",
+              "Newport Steam Factory"
+            ],
+            [
+              "17337879",
+              "HMS Euphrates (1866)"
+            ],
+            [
+              "17344814",
+              "Heritage Mill, North Chailey"
+            ],
+            [
+              "17337951",
+              "HMS Crocodile (1867)"
+            ],
+            [
+              "17334365",
+              "Anataboshi"
+            ],
+            [
+              "17346412",
+              "Toyota Corolla (E20)"
+            ],
+            [
+              "17343497",
+              "Displacer (disambiguation)"
+            ],
+            [
+              "17335944",
+              "Mike Costin"
+            ],
+            [
+              "17325828",
+              "Ogi, Niigata"
+            ],
+            [
+              "17342983",
+              "Allendale Mill"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Samurai code Bushido Japan",
+          "seconds": 0.0002512910000000146,
+          "error": null,
+          "top": [
+            [
+              "17333581",
+              "Variations of Australian rules football"
+            ],
+            [
+              "17347567",
+              "Issie"
+            ],
+            [
+              "17340422",
+              "TYN"
+            ],
+            [
+              "17334666",
+              "12345"
+            ],
+            [
+              "17327124",
+              "Vamaj"
+            ],
+            [
+              "17332785",
+              "WaveMaker"
+            ],
+            [
+              "17348358",
+              "Orihara Station"
+            ],
+            [
+              "17348024",
+              "My\u014dkaku Station"
+            ],
+            [
+              "17339539",
+              "Kawachi-Mori Station"
+            ],
+            [
+              "17348310",
+              "Takezawa Station"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Silk Road trade cultural exchange",
+          "seconds": 0.0005297499999999955,
+          "error": null,
+          "top": [
+            [
+              "17325393",
+              "Silk Stocking Sal"
+            ],
+            [
+              "17335075",
+              "James Ford Bell Library"
+            ],
+            [
+              "17335512",
+              "James Ford Bell Lecture"
+            ],
+            [
+              "17330261",
+              "Gifting remittances"
+            ],
+            [
+              "17344184",
+              "Long Is the Road (Am\u00e9ricain)"
+            ],
+            [
+              "17344685",
+              "1977\u201378 Boston Celtics season"
+            ],
+            [
+              "17328104",
+              "Dabhol"
+            ],
+            [
+              "17346636",
+              "Jeong-dong"
+            ],
+            [
+              "17328914",
+              "Confederaci\u00f3n Nacional de Trabajadores (1952)"
+            ],
+            [
+              "17339718",
+              "One World Yellow Pages"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Fossil fuels climate change",
+          "seconds": 0.00030120899999999673,
+          "error": null,
+          "top": [
+            [
+              "17335975",
+              "Climate of Argentina"
+            ],
+            [
+              "17326499",
+              "Climate of Ireland"
+            ],
+            [
+              "17344658",
+              "Lake Yoa"
+            ],
+            [
+              "17347180",
+              "Bob Peirce"
+            ],
+            [
+              "17336069",
+              "Hallopodidae"
+            ],
+            [
+              "17341778",
+              "C. Maxwell Stanley"
+            ],
+            [
+              "17341892",
+              "Stanley Center for Peace and Security"
+            ],
+            [
+              "17342696",
+              "Mounlapamok District"
+            ],
+            [
+              "17325502",
+              "Capetus (amphibian)"
+            ],
+            [
+              "17333398",
+              "Nurocyon"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Steam locomotive transportation history",
+          "seconds": 0.00020125000000001392,
+          "error": null,
+          "top": [
+            [
+              "17325828",
+              "Ogi, Niigata"
+            ],
+            [
+              "17328710",
+              "Michigan Limestone and Chemical Company"
+            ],
+            [
+              "17340960",
+              "Newport Steam Factory"
+            ],
+            [
+              "17337410",
+              "Milang, South Australia"
+            ],
+            [
+              "17337951",
+              "HMS Crocodile (1867)"
+            ],
+            [
+              "17337879",
+              "HMS Euphrates (1866)"
+            ],
+            [
+              "17346724",
+              "San Joaqu\u00edn de Flores"
+            ],
+            [
+              "17344441",
+              "First Student Canada"
+            ],
+            [
+              "17340112",
+              "Selke"
+            ],
+            [
+              "17344137",
+              "Gwanghui-dong"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Mount Everest climbing expeditions",
+          "seconds": 0.00019424999999997916,
+          "error": null,
+          "top": [
+            [
+              "17327838",
+              "List of mountains in China"
+            ],
+            [
+              "17333631",
+              "Percy Sladen Memorial Trust"
+            ],
+            [
+              "17333142",
+              "Gregory Deyermenjian"
+            ],
+            [
+              "17325759",
+              "The Greenwood School (Putney, Vermont)"
+            ],
+            [
+              "17334422",
+              "Hayden Mountain"
+            ],
+            [
+              "17335649",
+              "Nikolai Korzhenevskiy"
+            ],
+            [
+              "17338336",
+              "Shire of Glengallan"
+            ],
+            [
+              "17337025",
+              "Inamura"
+            ],
+            [
+              "17331526",
+              "Garibaldi N\u00e9v\u00e9"
+            ],
+            [
+              "17331490",
+              "Sylvain Saudan"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        }
+      ],
+      "weights": {
+        "title": 3
+      },
+      "top10_hits": 0
+    },
+    "anchor": {
+      "summary": {
+        "seconds": 0.00046994100000000036,
+        "p5": 0.0,
+        "p10": 0.0,
+        "ap10": 0.0,
+        "f30": 0.0,
+        "quality": 0.0,
+        "median": 0.0004813955000000092,
+        "p95": 0.0006968330000000078,
+        "maximum": 0.0007386669999999984,
+        "failures": 0,
+        "over_limit": 0
+      },
+      "rows": [
+        {
+          "query": "Gothic literature Mary Shelley",
+          "seconds": 0.000482541000000003,
+          "error": null,
+          "top": [
+            [
+              "17344490",
+              "Master of the T\u0159ebo\u0148 Altarpiece"
+            ],
+            [
+              "17327736",
+              "Home Farm Twins"
+            ],
+            [
+              "17328847",
+              "Master of the Imhoff Altar"
+            ],
+            [
+              "17340340",
+              "Sharpe, Paley and Austin"
+            ],
+            [
+              "17325989",
+              "Mary Ann Shadd Cary House"
+            ],
+            [
+              "17338337",
+              "Roman Catholic Deanery of Sumy"
+            ],
+            [
+              "17343105",
+              "Derek Attridge"
+            ],
+            [
+              "17343292",
+              "Master of the Bamberg Altar"
+            ],
+            [
+              "17342057",
+              "Cathedral Basilica of the Assumption, Pelplin"
+            ],
+            [
+              "17327485",
+              "Castle of Leiria"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Stonehenge prehistoric monument",
+          "seconds": 0.00020675000000000554,
+          "error": null,
+          "top": [
+            [
+              "17333634",
+              "Cloud County Veterans Memorial"
+            ],
+            [
+              "17348131",
+              "Curti, Campania"
+            ],
+            [
+              "17333398",
+              "Nurocyon"
+            ],
+            [
+              "17336069",
+              "Hallopodidae"
+            ],
+            [
+              "17343368",
+              "Castle of Our\u00e9m"
+            ],
+            [
+              "17326057",
+              "Capitosaurus"
+            ],
+            [
+              "17349031",
+              "Double L Site, RI-958"
+            ],
+            [
+              "17347713",
+              "Matanzas (disambiguation)"
+            ],
+            [
+              "17344968",
+              "Index of Utah-related articles"
+            ],
+            [
+              "17346275",
+              "Breezy Hill Site (RI-957)"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Quantum computing future technology",
+          "seconds": 0.0005420829999999988,
+          "error": null,
+          "top": [
+            [
+              "17328563",
+              "Modulating retro-reflector"
+            ],
+            [
+              "17337967",
+              "Negativity"
+            ],
+            [
+              "17346806",
+              "No Future No Hope"
+            ],
+            [
+              "17324747",
+              "Canada Science and Technology Museum"
+            ],
+            [
+              "17324908",
+              "LongPen"
+            ],
+            [
+              "17344601",
+              "Help"
+            ],
+            [
+              "17344170",
+              "Beautiful Future"
+            ],
+            [
+              "17341064",
+              "Christopher Snowden"
+            ],
+            [
+              "17326215",
+              "Logical spreadsheet"
+            ],
+            [
+              "17344413",
+              "Harley Parker"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Wright brothers first flight",
+          "seconds": 0.00038891699999998863,
+          "error": null,
+          "top": [
+            [
+              "17336221",
+              "Christopher J. H. Wright"
+            ],
+            [
+              "17341628",
+              "Wood Brothers"
+            ],
+            [
+              "17341625",
+              "Wood Brothers Racing"
+            ],
+            [
+              "17337830",
+              "Lykes Brothers"
+            ],
+            [
+              "17341962",
+              "Eagle Dynamics"
+            ],
+            [
+              "17341939",
+              "Gloria Coleman"
+            ],
+            [
+              "17339162",
+              "Woman in the Moon (disambiguation)"
+            ],
+            [
+              "17330316",
+              "Luis de Florez"
+            ],
+            [
+              "17344193",
+              "Keystone NK"
+            ],
+            [
+              "17342533",
+              "Richard Liberty"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Fossil record paleontology evidence",
+          "seconds": 0.0006382090000000007,
+          "error": null,
+          "top": [
+            [
+              "17325502",
+              "Capetus (amphibian)"
+            ],
+            [
+              "17342159",
+              "Unfair prejudice in United States evidence law"
+            ],
+            [
+              "17336069",
+              "Hallopodidae"
+            ],
+            [
+              "17333398",
+              "Nurocyon"
+            ],
+            [
+              "17342884",
+              "Berthold Landauer"
+            ],
+            [
+              "17347033",
+              "Haakon Arntzen"
+            ],
+            [
+              "17334584",
+              "George Butler (record producer)"
+            ],
+            [
+              "17325776",
+              "Acheloma"
+            ],
+            [
+              "17327032",
+              "Chaff on the Wind"
+            ],
+            [
+              "17343069",
+              "Allenville Mill Storehouse"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Nanotechnology materials science",
+          "seconds": 0.0005258340000000028,
+          "error": null,
+          "top": [
+            [
+              "17344326",
+              "Omar M. Yaghi"
+            ],
+            [
+              "17341599",
+              "Administration Building, Carnegie Institution of Washington"
+            ],
+            [
+              "17324747",
+              "Canada Science and Technology Museum"
+            ],
+            [
+              "17337921",
+              "D. J. Sindh Government Science College"
+            ],
+            [
+              "17327644",
+              "Open textbook"
+            ],
+            [
+              "17343505",
+              "AuthorAID"
+            ],
+            [
+              "17326228",
+              "History of structural engineering"
+            ],
+            [
+              "17335075",
+              "James Ford Bell Library"
+            ],
+            [
+              "17334339",
+              "Notre Dame-Siena College of Polomolok"
+            ],
+            [
+              "17332858",
+              "Nigel Shadbolt"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Television invention broadcast media",
+          "seconds": 0.0005890420000000118,
+          "error": null,
+          "top": [
+            [
+              "17348553",
+              "Norm Marshall"
+            ],
+            [
+              "17336029",
+              "Bindass"
+            ],
+            [
+              "17344973",
+              "The Legend of White Fang"
+            ],
+            [
+              "17338878",
+              "T\u00e9l\u00e9 Match"
+            ],
+            [
+              "17328313",
+              "Vivi Zigler"
+            ],
+            [
+              "17342055",
+              "The Misfit (TV series)"
+            ],
+            [
+              "17337570",
+              "Tinopolis"
+            ],
+            [
+              "17343940",
+              "Querida enemiga"
+            ],
+            [
+              "17325491",
+              "See You, See Me"
+            ],
+            [
+              "17327736",
+              "Home Farm Twins"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Shakespeare plays Elizabethan theatre",
+          "seconds": 0.00046733299999998645,
+          "error": null,
+          "top": [
+            [
+              "17344978",
+              "Motley Theatre Design Group"
+            ],
+            [
+              "17345716",
+              "Melly Still"
+            ],
+            [
+              "17335426",
+              "Bakersfield Community Theatre"
+            ],
+            [
+              "17328262",
+              "Frank Moher"
+            ],
+            [
+              "17340421",
+              "Annie Baker"
+            ],
+            [
+              "17342240",
+              "Tim Hatley"
+            ],
+            [
+              "17342556",
+              "Howard Bay (designer)"
+            ],
+            [
+              "17337367",
+              "Rachel Tucker"
+            ],
+            [
+              "17339162",
+              "Woman in the Moon (disambiguation)"
+            ],
+            [
+              "17343198",
+              "Folger"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "DNA double helix discovery",
+          "seconds": 0.00037258300000000966,
+          "error": null,
+          "top": [
+            [
+              "17336491",
+              "Genetic history of the British Isles"
+            ],
+            [
+              "17339449",
+              "RNA immunoprecipitation chip"
+            ],
+            [
+              "17332845",
+              "2590 Mour\u00e3o"
+            ],
+            [
+              "17325841",
+              "9-Aminoacridine"
+            ],
+            [
+              "17349031",
+              "Double L Site, RI-958"
+            ],
+            [
+              "17333142",
+              "Gregory Deyermenjian"
+            ],
+            [
+              "17337829",
+              "AM-905"
+            ],
+            [
+              "17330669",
+              "15811 N\u00fcsslein-Volhard"
+            ],
+            [
+              "17330517",
+              "1466 M\u00fcndleria"
+            ],
+            [
+              "17339151",
+              "Chatham Island (Western Australia)"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Renaissance architecture Florence Italy",
+          "seconds": 0.0005374580000000184,
+          "error": null,
+          "top": [
+            [
+              "17331964",
+              "Lajos Kozma"
+            ],
+            [
+              "17346648",
+              "Giuseppina Ronzi de Begnis"
+            ],
+            [
+              "17338406",
+              "Carlo Scorza"
+            ],
+            [
+              "17327513",
+              "Kjellgren Kaminsky Architecture"
+            ],
+            [
+              "17332544",
+              "General Federation of Women's Clubs Headquarters"
+            ],
+            [
+              "17344778",
+              "Jonel Perlea"
+            ],
+            [
+              "17326841",
+              "Palmerston-Little Italy"
+            ],
+            [
+              "17348427",
+              "Thomas W. Hyde"
+            ],
+            [
+              "17325072",
+              "National Geographic Institute (Belgium)"
+            ],
+            [
+              "17329360",
+              "Paola Fantato"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Renaissance art Leonardo da Vinci",
+          "seconds": 0.0004802500000000154,
+          "error": null,
+          "top": [
+            [
+              "17338299",
+              "Famulus"
+            ],
+            [
+              "17347729",
+              "McMaster School"
+            ],
+            [
+              "17334608",
+              "John Hilliard (artist)"
+            ],
+            [
+              "17332544",
+              "General Federation of Women's Clubs Headquarters"
+            ],
+            [
+              "17343938",
+              "The Armory Show (art fair)"
+            ],
+            [
+              "17338471",
+              "Art of the Devil"
+            ],
+            [
+              "17325072",
+              "National Geographic Institute (Belgium)"
+            ],
+            [
+              "17341153",
+              "Artnet"
+            ],
+            [
+              "17334863",
+              "List of University of Pittsburgh buildings"
+            ],
+            [
+              "17341618",
+              "Perlachturm"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Viking exploration North America",
+          "seconds": 0.0007386669999999984,
+          "error": null,
+          "top": [
+            [
+              "17333142",
+              "Gregory Deyermenjian"
+            ],
+            [
+              "17336491",
+              "Genetic history of the British Isles"
+            ],
+            [
+              "17337994",
+              "Amara blanchardi"
+            ],
+            [
+              "17325611",
+              "Rexford Orotaloa"
+            ],
+            [
+              "17334860",
+              "Pilgrim Lutheran School, Chicago"
+            ],
+            [
+              "17338717",
+              "Into the Darkness"
+            ],
+            [
+              "17335512",
+              "James Ford Bell Lecture"
+            ],
+            [
+              "17346506",
+              "Viva la Vida Tour"
+            ],
+            [
+              "17325989",
+              "Mary Ann Shadd Cary House"
+            ],
+            [
+              "17346563",
+              "Toyota Corolla (E80)"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Ballet origins France Russia",
+          "seconds": 0.0005604589999999854,
+          "error": null,
+          "top": [
+            [
+              "17344167",
+              "Silvia Azzoni"
+            ],
+            [
+              "17328259",
+              "Ondine (ballet)"
+            ],
+            [
+              "17329235",
+              "Tame bear"
+            ],
+            [
+              "17327865",
+              "Vice President of Russia"
+            ],
+            [
+              "17341920",
+              "In G Major"
+            ],
+            [
+              "17326663",
+              "La sonnambula (Balanchine)"
+            ],
+            [
+              "17343506",
+              "Ill Chemistry"
+            ],
+            [
+              "17344032",
+              "Tonight (France Joli album)"
+            ],
+            [
+              "17332275",
+              "List of number-one singles of 1956 (France)"
+            ],
+            [
+              "17326023",
+              "International Arctic Buoy Program"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Printing press invention Gutenberg",
+          "seconds": 0.0004177499999999945,
+          "error": null,
+          "top": [
+            [
+              "17345518",
+              "John Chryssavgis"
+            ],
+            [
+              "17340504",
+              "Cross-stringing"
+            ],
+            [
+              "17345460",
+              "Tanar of Pellucidar"
+            ],
+            [
+              "17340458",
+              "Hand drill (hieroglyph)"
+            ],
+            [
+              "17343105",
+              "Derek Attridge"
+            ],
+            [
+              "17337217",
+              "University of Diyala"
+            ],
+            [
+              "17348735",
+              "Samuel B. Conant House"
+            ],
+            [
+              "17325600",
+              "St. Charles Convention Center"
+            ],
+            [
+              "17344413",
+              "Harley Parker"
+            ],
+            [
+              "17337598",
+              "Gary Beckman"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Solar eclipse astronomy observation",
+          "seconds": 0.0003237919999999894,
+          "error": null,
+          "top": [
+            [
+              "17330683",
+              "1608 Mu\u00f1oz"
+            ],
+            [
+              "17332845",
+              "2590 Mour\u00e3o"
+            ],
+            [
+              "17346444",
+              "Harry McCaffery"
+            ],
+            [
+              "17345722",
+              "Jack Gleason"
+            ],
+            [
+              "17344141",
+              "Sleeper Sullivan"
+            ],
+            [
+              "17330555",
+              "1513 M\u00e1tra"
+            ],
+            [
+              "17330632",
+              "1563 No\u00ebl"
+            ],
+            [
+              "17330669",
+              "15811 N\u00fcsslein-Volhard"
+            ],
+            [
+              "17330517",
+              "1466 M\u00fcndleria"
+            ],
+            [
+              "17332831",
+              "2486 Mets\u00e4hovi"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Green Revolution agriculture yield",
+          "seconds": 0.0005212079999999952,
+          "error": null,
+          "top": [
+            [
+              "17344668",
+              "Agriculture & New York State Horse Breeding Development Fund"
+            ],
+            [
+              "17345579",
+              "Ti Green"
+            ],
+            [
+              "17328425",
+              "Viscoplasticity"
+            ],
+            [
+              "17327326",
+              "Badway Green"
+            ],
+            [
+              "17340059",
+              "Systematic hierarchical approach for resilient process screening"
+            ],
+            [
+              "17334365",
+              "Anataboshi"
+            ],
+            [
+              "17347452",
+              "Green\u2013Davies\u2013Mingos rules"
+            ],
+            [
+              "17330802",
+              "List of committees of the Northern Ireland Assembly"
+            ],
+            [
+              "17344032",
+              "Tonight (France Joli album)"
+            ],
+            [
+              "17338276",
+              "Greeks in Austria"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Great Fire of London 1666",
+          "seconds": 0.0005421250000000044,
+          "error": null,
+          "top": [
+            [
+              "17335456",
+              "The Irish Post"
+            ],
+            [
+              "17345871",
+              "Blackwall Buildings"
+            ],
+            [
+              "17345959",
+              "Pontus Norgren"
+            ],
+            [
+              "17339732",
+              "Spud gun"
+            ],
+            [
+              "17327032",
+              "Chaff on the Wind"
+            ],
+            [
+              "17338823",
+              "Eric Kennington"
+            ],
+            [
+              "17328928",
+              "Spanish cruiser Isla de Luz\u00f3n"
+            ],
+            [
+              "17345518",
+              "John Chryssavgis"
+            ],
+            [
+              "17325025",
+              "Great Observatories Origins Deep Survey"
+            ],
+            [
+              "17339014",
+              "Nightmare Creatures II"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Robotics automation industry",
+          "seconds": 0.0003231249999999797,
+          "error": null,
+          "top": [
+            [
+              "17335195",
+              "Lahore Chamber of Commerce & Industry"
+            ],
+            [
+              "17328792",
+              "Christ School, Bangalore"
+            ],
+            [
+              "17327124",
+              "Vamaj"
+            ],
+            [
+              "17329192",
+              "Haslett (surname)"
+            ],
+            [
+              "17343125",
+              "Anne Rapp"
+            ],
+            [
+              "17328518",
+              "Critical Watch"
+            ],
+            [
+              "17340385",
+              "Oscar Wergeland"
+            ],
+            [
+              "17334928",
+              "Ghukasyan"
+            ],
+            [
+              "17341065",
+              "Dave Jenks"
+            ],
+            [
+              "17337243",
+              "Kaoru Mfaume"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Industrial Revolution steam engines",
+          "seconds": 0.0005006660000000107,
+          "error": null,
+          "top": [
+            [
+              "17340960",
+              "Newport Steam Factory"
+            ],
+            [
+              "17337879",
+              "HMS Euphrates (1866)"
+            ],
+            [
+              "17344814",
+              "Heritage Mill, North Chailey"
+            ],
+            [
+              "17337951",
+              "HMS Crocodile (1867)"
+            ],
+            [
+              "17334365",
+              "Anataboshi"
+            ],
+            [
+              "17346412",
+              "Toyota Corolla (E20)"
+            ],
+            [
+              "17343497",
+              "Displacer (disambiguation)"
+            ],
+            [
+              "17335944",
+              "Mike Costin"
+            ],
+            [
+              "17325828",
+              "Ogi, Niigata"
+            ],
+            [
+              "17342983",
+              "Allendale Mill"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Samurai code Bushido Japan",
+          "seconds": 0.00040970899999998034,
+          "error": null,
+          "top": [
+            [
+              "17333581",
+              "Variations of Australian rules football"
+            ],
+            [
+              "17347567",
+              "Issie"
+            ],
+            [
+              "17340422",
+              "TYN"
+            ],
+            [
+              "17334666",
+              "12345"
+            ],
+            [
+              "17327124",
+              "Vamaj"
+            ],
+            [
+              "17332785",
+              "WaveMaker"
+            ],
+            [
+              "17348358",
+              "Orihara Station"
+            ],
+            [
+              "17348024",
+              "My\u014dkaku Station"
+            ],
+            [
+              "17339539",
+              "Kawachi-Mori Station"
+            ],
+            [
+              "17348310",
+              "Takezawa Station"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Silk Road trade cultural exchange",
+          "seconds": 0.0006968330000000078,
+          "error": null,
+          "top": [
+            [
+              "17325393",
+              "Silk Stocking Sal"
+            ],
+            [
+              "17335075",
+              "James Ford Bell Library"
+            ],
+            [
+              "17344184",
+              "Long Is the Road (Am\u00e9ricain)"
+            ],
+            [
+              "17335512",
+              "James Ford Bell Lecture"
+            ],
+            [
+              "17330261",
+              "Gifting remittances"
+            ],
+            [
+              "17344685",
+              "1977\u201378 Boston Celtics season"
+            ],
+            [
+              "17328104",
+              "Dabhol"
+            ],
+            [
+              "17346636",
+              "Jeong-dong"
+            ],
+            [
+              "17328914",
+              "Confederaci\u00f3n Nacional de Trabajadores (1952)"
+            ],
+            [
+              "17339718",
+              "One World Yellow Pages"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Fossil fuels climate change",
+          "seconds": 0.00042516700000000407,
+          "error": null,
+          "top": [
+            [
+              "17335975",
+              "Climate of Argentina"
+            ],
+            [
+              "17326499",
+              "Climate of Ireland"
+            ],
+            [
+              "17344658",
+              "Lake Yoa"
+            ],
+            [
+              "17347180",
+              "Bob Peirce"
+            ],
+            [
+              "17336069",
+              "Hallopodidae"
+            ],
+            [
+              "17341778",
+              "C. Maxwell Stanley"
+            ],
+            [
+              "17341892",
+              "Stanley Center for Peace and Security"
+            ],
+            [
+              "17342696",
+              "Mounlapamok District"
+            ],
+            [
+              "17325502",
+              "Capetus (amphibian)"
+            ],
+            [
+              "17333398",
+              "Nurocyon"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Steam locomotive transportation history",
+          "seconds": 0.00027325000000000266,
+          "error": null,
+          "top": [
+            [
+              "17325828",
+              "Ogi, Niigata"
+            ],
+            [
+              "17328710",
+              "Michigan Limestone and Chemical Company"
+            ],
+            [
+              "17340960",
+              "Newport Steam Factory"
+            ],
+            [
+              "17337410",
+              "Milang, South Australia"
+            ],
+            [
+              "17337951",
+              "HMS Crocodile (1867)"
+            ],
+            [
+              "17337879",
+              "HMS Euphrates (1866)"
+            ],
+            [
+              "17346724",
+              "San Joaqu\u00edn de Flores"
+            ],
+            [
+              "17344441",
+              "First Student Canada"
+            ],
+            [
+              "17340112",
+              "Selke"
+            ],
+            [
+              "17344137",
+              "Gwanghui-dong"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        },
+        {
+          "query": "Mount Everest climbing expeditions",
+          "seconds": 0.00031483300000001435,
+          "error": null,
+          "top": [
+            [
+              "17327838",
+              "List of mountains in China"
+            ],
+            [
+              "17333631",
+              "Percy Sladen Memorial Trust"
+            ],
+            [
+              "17333142",
+              "Gregory Deyermenjian"
+            ],
+            [
+              "17325759",
+              "The Greenwood School (Putney, Vermont)"
+            ],
+            [
+              "17334422",
+              "Hayden Mountain"
+            ],
+            [
+              "17335649",
+              "Nikolai Korzhenevskiy"
+            ],
+            [
+              "17338336",
+              "Shire of Glengallan"
+            ],
+            [
+              "17337025",
+              "Inamura"
+            ],
+            [
+              "17331526",
+              "Garibaldi N\u00e9v\u00e9"
+            ],
+            [
+              "17331490",
+              "Sylvain Saudan"
+            ]
+          ],
+          "p5": 0.0,
+          "p10": 0.0,
+          "ap10": 0.0,
+          "f30": 0.0,
+          "quality": 0.0
+        }
+      ],
+      "weights": {
+        "title": 3,
+        "anchor": 1
+      },
+      "top10_hits": 0
+    }
+  },
+  "peak_rss_native": 61276160
+}

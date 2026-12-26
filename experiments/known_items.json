@@ -1,0 +1,2343 @@
+{
+  "commit": "0b82ab28881718019222d4131029791df62c77d1",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "documents": 2000,
+  "results": {
+    "cosine": {
+      "top1": 9,
+      "top10": 12,
+      "mrr": 0.8333333333333334,
+      "seconds": 0.00035181958333333163,
+      "rows": [
+        {
+          "query": "science museum Ottawa",
+          "target": "17324747",
+          "rank": 1,
+          "seconds": 0.0006016249999999945,
+          "top": [
+            [
+              "17324747",
+              "Canada Science and Technology Museum"
+            ],
+            [
+              "17332858",
+              "Nigel Shadbolt"
+            ],
+            [
+              "17339607",
+              "The Goddess of Ganymede"
+            ],
+            [
+              "17336410",
+              "Burley Hill"
+            ],
+            [
+              "17334644",
+              "William S. Livingston"
+            ],
+            [
+              "17325121",
+              "Margaret Woodbury Strong"
+            ],
+            [
+              "17334339",
+              "Notre Dame-Siena College of Polomolok"
+            ],
+            [
+              "17337217",
+              "University of Diyala"
+            ],
+            [
+              "17331056",
+              "Dropship"
+            ],
+            [
+              "17347851",
+              "Sander Gliboff"
+            ]
+          ]
+        },
+        {
+          "query": "Margaret Atwood remote signature",
+          "target": "17324908",
+          "rank": 1,
+          "seconds": 0.00023779200000000056,
+          "top": [
+            [
+              "17324908",
+              "LongPen"
+            ],
+            [
+              "17339581",
+              "Shimao, Chipwi"
+            ],
+            [
+              "17325121",
+              "Margaret Woodbury Strong"
+            ],
+            [
+              "17336073",
+              "Margaret Fink"
+            ],
+            [
+              "17340421",
+              "Annie Baker"
+            ],
+            [
+              "17344978",
+              "Motley Theatre Design Group"
+            ],
+            [
+              "17335592",
+              "Amoene van Haersolte"
+            ],
+            [
+              "17341361",
+              "Baron Tornado Index"
+            ],
+            [
+              "17341911",
+              "Pha Oudom District"
+            ],
+            [
+              "17340829",
+              "Robert Byron, 13th Baron Byron"
+            ]
+          ]
+        },
+        {
+          "query": "Hubble deep sky survey",
+          "target": "17325025",
+          "rank": 1,
+          "seconds": 0.0003770419999999941,
+          "top": [
+            [
+              "17325025",
+              "Great Observatories Origins Deep Survey"
+            ],
+            [
+              "17334512",
+              "4432 McGraw-Hill"
+            ],
+            [
+              "17332264",
+              "Swanton, Maryland"
+            ],
+            [
+              "17330042",
+              "Pratt's sign"
+            ],
+            [
+              "17330683",
+              "1608 Mu\u00f1oz"
+            ],
+            [
+              "17339645",
+              "Thurvaston"
+            ],
+            [
+              "17330632",
+              "1563 No\u00ebl"
+            ],
+            [
+              "17326667",
+              "Ninole Hills"
+            ],
+            [
+              "17343063",
+              "Viengthong District, Houaphanh"
+            ],
+            [
+              "17329031",
+              "The Bird's Nest (house)"
+            ]
+          ]
+        },
+        {
+          "query": "cancer information database",
+          "target": "17325030",
+          "rank": 1,
+          "seconds": 0.00039720800000001,
+          "top": [
+            [
+              "17325030",
+              "Physician Data Query"
+            ],
+            [
+              "17340032",
+              "Cancer Treatment Centers of America Championship at Surprise"
+            ],
+            [
+              "17329236",
+              "Francisco Martins Rodrigues"
+            ],
+            [
+              "17348193",
+              "Phil Gee"
+            ],
+            [
+              "17348268",
+              "Neil Lewis (footballer)"
+            ],
+            [
+              "17337559",
+              "Centre for Research on the Epidemiology of Disasters"
+            ],
+            [
+              "17331321",
+              "Martin Reeves"
+            ],
+            [
+              "17329204",
+              "Ernst Bolld\u00e9n"
+            ],
+            [
+              "17331978",
+              "Stuart Wilson (footballer)"
+            ],
+            [
+              "17337167",
+              "Skimmia laureola"
+            ]
+          ]
+        },
+        {
+          "query": "toy collector philanthropist",
+          "target": "17325121",
+          "rank": 3,
+          "seconds": 0.0001658749999999959,
+          "top": [
+            [
+              "17339732",
+              "Spud gun"
+            ],
+            [
+              "17325625",
+              "Furryville"
+            ],
+            [
+              "17325121",
+              "Margaret Woodbury Strong"
+            ],
+            [
+              "17342824",
+              "Dreamtime (musical)"
+            ],
+            [
+              "17341340",
+              "Phillipps"
+            ],
+            [
+              "17326268",
+              "Army and Navy YMCA"
+            ],
+            [
+              "17337466",
+              "Graphium weiskei"
+            ],
+            [
+              "17341778",
+              "C. Maxwell Stanley"
+            ],
+            [
+              "17344129",
+              "Alma Karlin"
+            ],
+            [
+              "17329437",
+              "Slovene Society"
+            ]
+          ]
+        },
+        {
+          "query": "Syfy science fiction series",
+          "target": "17325132",
+          "rank": 3,
+          "seconds": 0.00042820799999999937,
+          "top": [
+            [
+              "17339607",
+              "The Goddess of Ganymede"
+            ],
+            [
+              "17331056",
+              "Dropship"
+            ],
+            [
+              "17325132",
+              "Warehouse 13"
+            ],
+            [
+              "17344784",
+              "Martin Hanford"
+            ],
+            [
+              "17332858",
+              "Nigel Shadbolt"
+            ],
+            [
+              "17346038",
+              "Pep, New Mexico"
+            ],
+            [
+              "17344973",
+              "The Legend of White Fang"
+            ],
+            [
+              "17337334",
+              "Early Bird (short story)"
+            ],
+            [
+              "17334644",
+              "William S. Livingston"
+            ],
+            [
+              "17324747",
+              "Canada Science and Technology Museum"
+            ]
+          ]
+        },
+        {
+          "query": "Philippine navy patrol ships",
+          "target": "17325143",
+          "rank": 1,
+          "seconds": 0.00024483399999999933,
+          "top": [
+            [
+              "17325143",
+              "Jacinto-class patrol vessel"
+            ],
+            [
+              "17332289",
+              "USS PC-1179"
+            ],
+            [
+              "17328928",
+              "Spanish cruiser Isla de Luz\u00f3n"
+            ],
+            [
+              "17329552",
+              "Spanish gunboat Marques del Duero"
+            ],
+            [
+              "17337879",
+              "HMS Euphrates (1866)"
+            ],
+            [
+              "17329694",
+              "Wreck Sites of HMS Cerberus and HMS Lark"
+            ],
+            [
+              "17337334",
+              "Early Bird (short story)"
+            ],
+            [
+              "17337951",
+              "HMS Crocodile (1867)"
+            ],
+            [
+              "17338212",
+              "Juan Guillermo More"
+            ],
+            [
+              "17338204",
+              "HMS Malabar (1866)"
+            ]
+          ]
+        },
+        {
+          "query": "HTC mobile phone",
+          "target": "17325181",
+          "rank": 1,
+          "seconds": 0.00015412500000000495,
+          "top": [
+            [
+              "17325181",
+              "HTC Touch Diamond"
+            ],
+            [
+              "17339186",
+              "Loop (mobile)"
+            ],
+            [
+              "17339231",
+              "Frog Mobile"
+            ],
+            [
+              "17334301",
+              "Social photography"
+            ],
+            [
+              "17348610",
+              "Luke Carlin"
+            ],
+            [
+              "17328201",
+              "Trifid"
+            ],
+            [
+              "17324736",
+              "An Awfully Big Adventure"
+            ],
+            [
+              "17332785",
+              "WaveMaker"
+            ],
+            [
+              "17327014",
+              "Television Preview"
+            ],
+            [
+              "17336538",
+              "Postkodmiljon\u00e4ren"
+            ]
+          ]
+        },
+        {
+          "query": "US House office buildings",
+          "target": "17325223",
+          "rank": 1,
+          "seconds": 0.00046520799999999474,
+          "top": [
+            [
+              "17325223",
+              "House Office Building Commission"
+            ],
+            [
+              "17344369",
+              "200 South Wacker Drive"
+            ],
+            [
+              "17331675",
+              "353 North Clark"
+            ],
+            [
+              "17348880",
+              "Nathaniel Daggett House"
+            ],
+            [
+              "17345871",
+              "Blackwall Buildings"
+            ],
+            [
+              "17329031",
+              "The Bird's Nest (house)"
+            ],
+            [
+              "17346223",
+              "Bicknell\u2013Armington Lightning Splitter House"
+            ],
+            [
+              "17332421",
+              "Dr. Charles Cotton House"
+            ],
+            [
+              "17341768",
+              "Stone House Inn"
+            ],
+            [
+              "17341119",
+              "Capt. John Mawdsley House"
+            ]
+          ]
+        },
+        {
+          "query": "Robert Kardashian reality TV",
+          "target": "17325260",
+          "rank": 1,
+          "seconds": 0.0002611669999999927,
+          "top": [
+            [
+              "17325260",
+              "Rob Kardashian"
+            ],
+            [
+              "17329265",
+              "Kris Jenner"
+            ],
+            [
+              "17346154",
+              "European Tour 1995"
+            ],
+            [
+              "17342976",
+              "Tevis Clyde Smith"
+            ],
+            [
+              "17344995",
+              "Burn (Defiance EP)"
+            ],
+            [
+              "17333632",
+              "Defiance (EP)"
+            ],
+            [
+              "17335241",
+              "The Pride of Bear Creek"
+            ],
+            [
+              "17343962",
+              "Red Blades of Black Cathay"
+            ],
+            [
+              "17342035",
+              "Singers in the Shadows"
+            ],
+            [
+              "17344573",
+              "1991\u201392 Boston Celtics season"
+            ]
+          ]
+        },
+        {
+          "query": "community near San Francisco airport",
+          "target": "17324704",
+          "rank": 3,
+          "seconds": 0.0005299589999999965,
+          "top": [
+            [
+              "17336117",
+              "List of ALMA de M\u00e9xico destinations"
+            ],
+            [
+              "17340630",
+              "List of Aero California destinations"
+            ],
+            [
+              "17324704",
+              "Lomita Park, California"
+            ],
+            [
+              "17347599",
+              "List of Aviacsa destinations"
+            ],
+            [
+              "17341012",
+              "List of Volaris destinations"
+            ],
+            [
+              "17346741",
+              "List of Aeromar destinations"
+            ],
+            [
+              "17338439",
+              "NJCAA Region 23"
+            ],
+            [
+              "17338385",
+              "Joe Rosselli"
+            ],
+            [
+              "17339171",
+              "Mississippi Association of Community & Junior Colleges"
+            ],
+            [
+              "17337468",
+              "Midwest Football Conference (NJCAA)"
+            ]
+          ]
+        },
+        {
+          "query": "Norwegian village Senja",
+          "target": "17324672",
+          "rank": 1,
+          "seconds": 0.00035879199999999667,
+          "top": [
+            [
+              "17324672",
+              "Langnes, Troms"
+            ],
+            [
+              "17340385",
+              "Oscar Wergeland"
+            ],
+            [
+              "17338956",
+              "Oslo Package 3"
+            ],
+            [
+              "17339102",
+              "Mathis Olimb"
+            ],
+            [
+              "17324835",
+              "Langenes, Vestland"
+            ],
+            [
+              "17329046",
+              "Kjartan Haugen"
+            ],
+            [
+              "17327776",
+              "Mats Zuccarello"
+            ],
+            [
+              "17338531",
+              "P\u00e5l Grotnes"
+            ],
+            [
+              "17335086",
+              "Blister (disambiguation)"
+            ],
+            [
+              "17324616",
+              "Langnes"
+            ]
+          ]
+        }
+      ]
+    },
+    "bm25": {
+      "top1": 12,
+      "top10": 12,
+      "mrr": 1.0,
+      "seconds": 0.0002825104999999983,
+      "rows": [
+        {
+          "query": "science museum Ottawa",
+          "target": "17324747",
+          "rank": 1,
+          "seconds": 0.0002652089999999885,
+          "top": [
+            [
+              "17324747",
+              "Canada Science and Technology Museum"
+            ],
+            [
+              "17333217",
+              "Percy Sladen"
+            ],
+            [
+              "17326006",
+              "Frank Genese"
+            ],
+            [
+              "17345954",
+              "Tony Duquette"
+            ],
+            [
+              "17345012",
+              "Samuel Gesser"
+            ],
+            [
+              "17334339",
+              "Notre Dame-Siena College of Polomolok"
+            ],
+            [
+              "17332858",
+              "Nigel Shadbolt"
+            ],
+            [
+              "17339607",
+              "The Goddess of Ganymede"
+            ],
+            [
+              "17337217",
+              "University of Diyala"
+            ],
+            [
+              "17336410",
+              "Burley Hill"
+            ]
+          ]
+        },
+        {
+          "query": "Margaret Atwood remote signature",
+          "target": "17324908",
+          "rank": 1,
+          "seconds": 0.0001889159999999973,
+          "top": [
+            [
+              "17324908",
+              "LongPen"
+            ],
+            [
+              "17325121",
+              "Margaret Woodbury Strong"
+            ],
+            [
+              "17336073",
+              "Margaret Fink"
+            ],
+            [
+              "17339581",
+              "Shimao, Chipwi"
+            ],
+            [
+              "17335592",
+              "Amoene van Haersolte"
+            ],
+            [
+              "17344978",
+              "Motley Theatre Design Group"
+            ],
+            [
+              "17340421",
+              "Annie Baker"
+            ],
+            [
+              "17340829",
+              "Robert Byron, 13th Baron Byron"
+            ],
+            [
+              "17341361",
+              "Baron Tornado Index"
+            ],
+            [
+              "17341911",
+              "Pha Oudom District"
+            ]
+          ]
+        },
+        {
+          "query": "Hubble deep sky survey",
+          "target": "17325025",
+          "rank": 1,
+          "seconds": 0.0002572919999999923,
+          "top": [
+            [
+              "17325025",
+              "Great Observatories Origins Deep Survey"
+            ],
+            [
+              "17332845",
+              "2590 Mour\u00e3o"
+            ],
+            [
+              "17344367",
+              "Ark Acton Academy"
+            ],
+            [
+              "17329612",
+              "Michael Arbuthnot"
+            ],
+            [
+              "17334512",
+              "4432 McGraw-Hill"
+            ],
+            [
+              "17326667",
+              "Ninole Hills"
+            ],
+            [
+              "17330683",
+              "1608 Mu\u00f1oz"
+            ],
+            [
+              "17330042",
+              "Pratt's sign"
+            ],
+            [
+              "17332264",
+              "Swanton, Maryland"
+            ],
+            [
+              "17348158",
+              "Madhu school bus bombing"
+            ]
+          ]
+        },
+        {
+          "query": "cancer information database",
+          "target": "17325030",
+          "rank": 1,
+          "seconds": 0.0002750830000000093,
+          "top": [
+            [
+              "17325030",
+              "Physician Data Query"
+            ],
+            [
+              "17340032",
+              "Cancer Treatment Centers of America Championship at Surprise"
+            ],
+            [
+              "17337559",
+              "Centre for Research on the Epidemiology of Disasters"
+            ],
+            [
+              "17329236",
+              "Francisco Martins Rodrigues"
+            ],
+            [
+              "17329204",
+              "Ernst Bolld\u00e9n"
+            ],
+            [
+              "17348193",
+              "Phil Gee"
+            ],
+            [
+              "17341765",
+              "Sangeen Wali Khan"
+            ],
+            [
+              "17341153",
+              "Artnet"
+            ],
+            [
+              "17336527",
+              "PRO-IP Act"
+            ],
+            [
+              "17341180",
+              "Speaking in Strings"
+            ]
+          ]
+        },
+        {
+          "query": "toy collector philanthropist",
+          "target": "17325121",
+          "rank": 1,
+          "seconds": 0.00012854199999999538,
+          "top": [
+            [
+              "17325121",
+              "Margaret Woodbury Strong"
+            ],
+            [
+              "17341340",
+              "Phillipps"
+            ],
+            [
+              "17339732",
+              "Spud gun"
+            ],
+            [
+              "17325625",
+              "Furryville"
+            ],
+            [
+              "17342824",
+              "Dreamtime (musical)"
+            ],
+            [
+              "17337466",
+              "Graphium weiskei"
+            ],
+            [
+              "17326268",
+              "Army and Navy YMCA"
+            ],
+            [
+              "17341778",
+              "C. Maxwell Stanley"
+            ],
+            [
+              "17341153",
+              "Artnet"
+            ],
+            [
+              "17344129",
+              "Alma Karlin"
+            ]
+          ]
+        },
+        {
+          "query": "Syfy science fiction series",
+          "target": "17325132",
+          "rank": 1,
+          "seconds": 0.0003901249999999912,
+          "top": [
+            [
+              "17325132",
+              "Warehouse 13"
+            ],
+            [
+              "17339607",
+              "The Goddess of Ganymede"
+            ],
+            [
+              "17331056",
+              "Dropship"
+            ],
+            [
+              "17344784",
+              "Martin Hanford"
+            ],
+            [
+              "17337334",
+              "Early Bird (short story)"
+            ],
+            [
+              "17339162",
+              "Woman in the Moon (disambiguation)"
+            ],
+            [
+              "17346038",
+              "Pep, New Mexico"
+            ],
+            [
+              "17328652",
+              "A Golden Anniversary Bibliography of Edgar Rice Burroughs"
+            ],
+            [
+              "17342035",
+              "Singers in the Shadows"
+            ],
+            [
+              "17346283",
+              "S. Darko"
+            ]
+          ]
+        },
+        {
+          "query": "Philippine navy patrol ships",
+          "target": "17325143",
+          "rank": 1,
+          "seconds": 0.00022004200000000362,
+          "top": [
+            [
+              "17325143",
+              "Jacinto-class patrol vessel"
+            ],
+            [
+              "17329552",
+              "Spanish gunboat Marques del Duero"
+            ],
+            [
+              "17332289",
+              "USS PC-1179"
+            ],
+            [
+              "17328928",
+              "Spanish cruiser Isla de Luz\u00f3n"
+            ],
+            [
+              "17337334",
+              "Early Bird (short story)"
+            ],
+            [
+              "17337879",
+              "HMS Euphrates (1866)"
+            ],
+            [
+              "17337951",
+              "HMS Crocodile (1867)"
+            ],
+            [
+              "17338204",
+              "HMS Malabar (1866)"
+            ],
+            [
+              "17339018",
+              "Pyramus (disambiguation)"
+            ],
+            [
+              "17329694",
+              "Wreck Sites of HMS Cerberus and HMS Lark"
+            ]
+          ]
+        },
+        {
+          "query": "HTC mobile phone",
+          "target": "17325181",
+          "rank": 1,
+          "seconds": 0.0001391669999999956,
+          "top": [
+            [
+              "17325181",
+              "HTC Touch Diamond"
+            ],
+            [
+              "17339186",
+              "Loop (mobile)"
+            ],
+            [
+              "17339231",
+              "Frog Mobile"
+            ],
+            [
+              "17334301",
+              "Social photography"
+            ],
+            [
+              "17332785",
+              "WaveMaker"
+            ],
+            [
+              "17328201",
+              "Trifid"
+            ],
+            [
+              "17348610",
+              "Luke Carlin"
+            ],
+            [
+              "17336538",
+              "Postkodmiljon\u00e4ren"
+            ],
+            [
+              "17324736",
+              "An Awfully Big Adventure"
+            ],
+            [
+              "17327014",
+              "Television Preview"
+            ]
+          ]
+        },
+        {
+          "query": "US House office buildings",
+          "target": "17325223",
+          "rank": 1,
+          "seconds": 0.0004372910000000063,
+          "top": [
+            [
+              "17325223",
+              "House Office Building Commission"
+            ],
+            [
+              "17347140",
+              "South Carolina State Armory"
+            ],
+            [
+              "17344369",
+              "200 South Wacker Drive"
+            ],
+            [
+              "17341045",
+              "Francis Malbone House"
+            ],
+            [
+              "17331675",
+              "353 North Clark"
+            ],
+            [
+              "17335751",
+              "Luce Hall"
+            ],
+            [
+              "17326611",
+              "Benjamin Barker House"
+            ],
+            [
+              "17335534",
+              "Hamilton Hoppin House"
+            ],
+            [
+              "17341119",
+              "Capt. John Mawdsley House"
+            ],
+            [
+              "17348321",
+              "Nishi-Shinjuku 3-Ch\u014dme Redevelopment"
+            ]
+          ]
+        },
+        {
+          "query": "Robert Kardashian reality TV",
+          "target": "17325260",
+          "rank": 1,
+          "seconds": 0.00023529200000001194,
+          "top": [
+            [
+              "17325260",
+              "Rob Kardashian"
+            ],
+            [
+              "17329265",
+              "Kris Jenner"
+            ],
+            [
+              "17333632",
+              "Defiance (EP)"
+            ],
+            [
+              "17344995",
+              "Burn (Defiance EP)"
+            ],
+            [
+              "17346154",
+              "European Tour 1995"
+            ],
+            [
+              "17347758",
+              "Bryan Niven"
+            ],
+            [
+              "17336523",
+              "Descriptive interpretation"
+            ],
+            [
+              "17330316",
+              "Luis de Florez"
+            ],
+            [
+              "17342976",
+              "Tevis Clyde Smith"
+            ],
+            [
+              "17326286",
+              "Theory of everything (disambiguation)"
+            ]
+          ]
+        },
+        {
+          "query": "community near San Francisco airport",
+          "target": "17324704",
+          "rank": 1,
+          "seconds": 0.0005088339999999858,
+          "top": [
+            [
+              "17324704",
+              "Lomita Park, California"
+            ],
+            [
+              "17340630",
+              "List of Aero California destinations"
+            ],
+            [
+              "17341012",
+              "List of Volaris destinations"
+            ],
+            [
+              "17336117",
+              "List of ALMA de M\u00e9xico destinations"
+            ],
+            [
+              "17335005",
+              "List of community college football programs"
+            ],
+            [
+              "17335291",
+              "Kyle Pennington"
+            ],
+            [
+              "17338385",
+              "Joe Rosselli"
+            ],
+            [
+              "17342287",
+              "1965\u201366 Boston Celtics season"
+            ],
+            [
+              "17338244",
+              "Keith Williams (baseball)"
+            ],
+            [
+              "17341380",
+              "Barrio de la Concepci\u00f3n (Madrid Metro)"
+            ]
+          ]
+        },
+        {
+          "query": "Norwegian village Senja",
+          "target": "17324672",
+          "rank": 1,
+          "seconds": 0.0003443330000000022,
+          "top": [
+            [
+              "17324672",
+              "Langnes, Troms"
+            ],
+            [
+              "17324835",
+              "Langenes, Vestland"
+            ],
+            [
+              "17324616",
+              "Langnes"
+            ],
+            [
+              "17340385",
+              "Oscar Wergeland"
+            ],
+            [
+              "17338956",
+              "Oslo Package 3"
+            ],
+            [
+              "17339102",
+              "Mathis Olimb"
+            ],
+            [
+              "17329046",
+              "Kjartan Haugen"
+            ],
+            [
+              "17338531",
+              "P\u00e5l Grotnes"
+            ],
+            [
+              "17327776",
+              "Mats Zuccarello"
+            ],
+            [
+              "17335086",
+              "Blister (disambiguation)"
+            ]
+          ]
+        }
+      ]
+    },
+    "title": {
+      "top1": 12,
+      "top10": 12,
+      "mrr": 1.0,
+      "seconds": 0.00035988866666666663,
+      "rows": [
+        {
+          "query": "science museum Ottawa",
+          "target": "17324747",
+          "rank": 1,
+          "seconds": 0.0003926249999999798,
+          "top": [
+            [
+              "17324747",
+              "Canada Science and Technology Museum"
+            ],
+            [
+              "17333217",
+              "Percy Sladen"
+            ],
+            [
+              "17341179",
+              "1812 Homestead Farm and Museum"
+            ],
+            [
+              "17337921",
+              "D. J. Sindh Government Science College"
+            ],
+            [
+              "17326006",
+              "Frank Genese"
+            ],
+            [
+              "17345954",
+              "Tony Duquette"
+            ],
+            [
+              "17345012",
+              "Samuel Gesser"
+            ],
+            [
+              "17334339",
+              "Notre Dame-Siena College of Polomolok"
+            ],
+            [
+              "17332858",
+              "Nigel Shadbolt"
+            ],
+            [
+              "17339607",
+              "The Goddess of Ganymede"
+            ]
+          ]
+        },
+        {
+          "query": "Margaret Atwood remote signature",
+          "target": "17324908",
+          "rank": 1,
+          "seconds": 0.00023695799999998157,
+          "top": [
+            [
+              "17324908",
+              "LongPen"
+            ],
+            [
+              "17325121",
+              "Margaret Woodbury Strong"
+            ],
+            [
+              "17336073",
+              "Margaret Fink"
+            ],
+            [
+              "17339581",
+              "Shimao, Chipwi"
+            ],
+            [
+              "17335592",
+              "Amoene van Haersolte"
+            ],
+            [
+              "17344978",
+              "Motley Theatre Design Group"
+            ],
+            [
+              "17340421",
+              "Annie Baker"
+            ],
+            [
+              "17340829",
+              "Robert Byron, 13th Baron Byron"
+            ],
+            [
+              "17341361",
+              "Baron Tornado Index"
+            ],
+            [
+              "17341911",
+              "Pha Oudom District"
+            ]
+          ]
+        },
+        {
+          "query": "Hubble deep sky survey",
+          "target": "17325025",
+          "rank": 1,
+          "seconds": 0.0003404170000000095,
+          "top": [
+            [
+              "17325025",
+              "Great Observatories Origins Deep Survey"
+            ],
+            [
+              "17332845",
+              "2590 Mour\u00e3o"
+            ],
+            [
+              "17344367",
+              "Ark Acton Academy"
+            ],
+            [
+              "17329612",
+              "Michael Arbuthnot"
+            ],
+            [
+              "17334512",
+              "4432 McGraw-Hill"
+            ],
+            [
+              "17326667",
+              "Ninole Hills"
+            ],
+            [
+              "17330683",
+              "1608 Mu\u00f1oz"
+            ],
+            [
+              "17330042",
+              "Pratt's sign"
+            ],
+            [
+              "17332264",
+              "Swanton, Maryland"
+            ],
+            [
+              "17348158",
+              "Madhu school bus bombing"
+            ]
+          ]
+        },
+        {
+          "query": "cancer information database",
+          "target": "17325030",
+          "rank": 1,
+          "seconds": 0.0003285410000000155,
+          "top": [
+            [
+              "17325030",
+              "Physician Data Query"
+            ],
+            [
+              "17340032",
+              "Cancer Treatment Centers of America Championship at Surprise"
+            ],
+            [
+              "17337559",
+              "Centre for Research on the Epidemiology of Disasters"
+            ],
+            [
+              "17329236",
+              "Francisco Martins Rodrigues"
+            ],
+            [
+              "17329204",
+              "Ernst Bolld\u00e9n"
+            ],
+            [
+              "17348193",
+              "Phil Gee"
+            ],
+            [
+              "17341765",
+              "Sangeen Wali Khan"
+            ],
+            [
+              "17341153",
+              "Artnet"
+            ],
+            [
+              "17336527",
+              "PRO-IP Act"
+            ],
+            [
+              "17341180",
+              "Speaking in Strings"
+            ]
+          ]
+        },
+        {
+          "query": "toy collector philanthropist",
+          "target": "17325121",
+          "rank": 1,
+          "seconds": 0.0001445000000000196,
+          "top": [
+            [
+              "17325121",
+              "Margaret Woodbury Strong"
+            ],
+            [
+              "17341340",
+              "Phillipps"
+            ],
+            [
+              "17339732",
+              "Spud gun"
+            ],
+            [
+              "17325625",
+              "Furryville"
+            ],
+            [
+              "17342824",
+              "Dreamtime (musical)"
+            ],
+            [
+              "17337466",
+              "Graphium weiskei"
+            ],
+            [
+              "17326268",
+              "Army and Navy YMCA"
+            ],
+            [
+              "17341778",
+              "C. Maxwell Stanley"
+            ],
+            [
+              "17341153",
+              "Artnet"
+            ],
+            [
+              "17344129",
+              "Alma Karlin"
+            ]
+          ]
+        },
+        {
+          "query": "Syfy science fiction series",
+          "target": "17325132",
+          "rank": 1,
+          "seconds": 0.000470540999999991,
+          "top": [
+            [
+              "17325132",
+              "Warehouse 13"
+            ],
+            [
+              "17339607",
+              "The Goddess of Ganymede"
+            ],
+            [
+              "17331056",
+              "Dropship"
+            ],
+            [
+              "17344784",
+              "Martin Hanford"
+            ],
+            [
+              "17337334",
+              "Early Bird (short story)"
+            ],
+            [
+              "17339162",
+              "Woman in the Moon (disambiguation)"
+            ],
+            [
+              "17346038",
+              "Pep, New Mexico"
+            ],
+            [
+              "17328652",
+              "A Golden Anniversary Bibliography of Edgar Rice Burroughs"
+            ],
+            [
+              "17342035",
+              "Singers in the Shadows"
+            ],
+            [
+              "17346283",
+              "S. Darko"
+            ]
+          ]
+        },
+        {
+          "query": "Philippine navy patrol ships",
+          "target": "17325143",
+          "rank": 1,
+          "seconds": 0.00030849999999998934,
+          "top": [
+            [
+              "17325143",
+              "Jacinto-class patrol vessel"
+            ],
+            [
+              "17329552",
+              "Spanish gunboat Marques del Duero"
+            ],
+            [
+              "17332289",
+              "USS PC-1179"
+            ],
+            [
+              "17328928",
+              "Spanish cruiser Isla de Luz\u00f3n"
+            ],
+            [
+              "17337334",
+              "Early Bird (short story)"
+            ],
+            [
+              "17337879",
+              "HMS Euphrates (1866)"
+            ],
+            [
+              "17337951",
+              "HMS Crocodile (1867)"
+            ],
+            [
+              "17338204",
+              "HMS Malabar (1866)"
+            ],
+            [
+              "17339018",
+              "Pyramus (disambiguation)"
+            ],
+            [
+              "17329694",
+              "Wreck Sites of HMS Cerberus and HMS Lark"
+            ]
+          ]
+        },
+        {
+          "query": "HTC mobile phone",
+          "target": "17325181",
+          "rank": 1,
+          "seconds": 0.000218542000000016,
+          "top": [
+            [
+              "17325181",
+              "HTC Touch Diamond"
+            ],
+            [
+              "17339186",
+              "Loop (mobile)"
+            ],
+            [
+              "17339231",
+              "Frog Mobile"
+            ],
+            [
+              "17334301",
+              "Social photography"
+            ],
+            [
+              "17332785",
+              "WaveMaker"
+            ],
+            [
+              "17328201",
+              "Trifid"
+            ],
+            [
+              "17348610",
+              "Luke Carlin"
+            ],
+            [
+              "17336538",
+              "Postkodmiljon\u00e4ren"
+            ],
+            [
+              "17324736",
+              "An Awfully Big Adventure"
+            ],
+            [
+              "17327014",
+              "Television Preview"
+            ]
+          ]
+        },
+        {
+          "query": "US House office buildings",
+          "target": "17325223",
+          "rank": 1,
+          "seconds": 0.0005542080000000005,
+          "top": [
+            [
+              "17325223",
+              "House Office Building Commission"
+            ],
+            [
+              "17341045",
+              "Francis Malbone House"
+            ],
+            [
+              "17326611",
+              "Benjamin Barker House"
+            ],
+            [
+              "17335534",
+              "Hamilton Hoppin House"
+            ],
+            [
+              "17341119",
+              "Capt. John Mawdsley House"
+            ],
+            [
+              "17335269",
+              "Levi H. Gale House"
+            ],
+            [
+              "17326671",
+              "Charles H. Baldwin House"
+            ],
+            [
+              "17334863",
+              "List of University of Pittsburgh buildings"
+            ],
+            [
+              "17341009",
+              "Lucas\u2013Johnston House"
+            ],
+            [
+              "17347140",
+              "South Carolina State Armory"
+            ]
+          ]
+        },
+        {
+          "query": "Robert Kardashian reality TV",
+          "target": "17325260",
+          "rank": 1,
+          "seconds": 0.00031404099999998714,
+          "top": [
+            [
+              "17325260",
+              "Rob Kardashian"
+            ],
+            [
+              "17329265",
+              "Kris Jenner"
+            ],
+            [
+              "17340829",
+              "Robert Byron, 13th Baron Byron"
+            ],
+            [
+              "17335111",
+              "Robert Dutil"
+            ],
+            [
+              "17333632",
+              "Defiance (EP)"
+            ],
+            [
+              "17344995",
+              "Burn (Defiance EP)"
+            ],
+            [
+              "17346154",
+              "European Tour 1995"
+            ],
+            [
+              "17347758",
+              "Bryan Niven"
+            ],
+            [
+              "17336523",
+              "Descriptive interpretation"
+            ],
+            [
+              "17335370",
+              "Robert Park (American football)"
+            ]
+          ]
+        },
+        {
+          "query": "community near San Francisco airport",
+          "target": "17324704",
+          "rank": 1,
+          "seconds": 0.0006219580000000058,
+          "top": [
+            [
+              "17324704",
+              "Lomita Park, California"
+            ],
+            [
+              "17340630",
+              "List of Aero California destinations"
+            ],
+            [
+              "17335005",
+              "List of community college football programs"
+            ],
+            [
+              "17341012",
+              "List of Volaris destinations"
+            ],
+            [
+              "17336117",
+              "List of ALMA de M\u00e9xico destinations"
+            ],
+            [
+              "17335291",
+              "Kyle Pennington"
+            ],
+            [
+              "17338385",
+              "Joe Rosselli"
+            ],
+            [
+              "17346724",
+              "San Joaqu\u00edn de Flores"
+            ],
+            [
+              "17342287",
+              "1965\u201366 Boston Celtics season"
+            ],
+            [
+              "17338244",
+              "Keith Williams (baseball)"
+            ]
+          ]
+        },
+        {
+          "query": "Norwegian village Senja",
+          "target": "17324672",
+          "rank": 1,
+          "seconds": 0.0003878330000000041,
+          "top": [
+            [
+              "17324672",
+              "Langnes, Troms"
+            ],
+            [
+              "17324835",
+              "Langenes, Vestland"
+            ],
+            [
+              "17324616",
+              "Langnes"
+            ],
+            [
+              "17340385",
+              "Oscar Wergeland"
+            ],
+            [
+              "17338956",
+              "Oslo Package 3"
+            ],
+            [
+              "17339102",
+              "Mathis Olimb"
+            ],
+            [
+              "17329046",
+              "Kjartan Haugen"
+            ],
+            [
+              "17338531",
+              "P\u00e5l Grotnes"
+            ],
+            [
+              "17327776",
+              "Mats Zuccarello"
+            ],
+            [
+              "17345112",
+              "Berkeley Mill Village"
+            ]
+          ]
+        }
+      ]
+    },
+    "anchor": {
+      "top1": 12,
+      "top10": 12,
+      "mrr": 1.0,
+      "seconds": 0.0004940729999999954,
+      "rows": [
+        {
+          "query": "science museum Ottawa",
+          "target": "17324747",
+          "rank": 1,
+          "seconds": 0.0004766669999999862,
+          "top": [
+            [
+              "17324747",
+              "Canada Science and Technology Museum"
+            ],
+            [
+              "17333217",
+              "Percy Sladen"
+            ],
+            [
+              "17341179",
+              "1812 Homestead Farm and Museum"
+            ],
+            [
+              "17337921",
+              "D. J. Sindh Government Science College"
+            ],
+            [
+              "17326006",
+              "Frank Genese"
+            ],
+            [
+              "17345954",
+              "Tony Duquette"
+            ],
+            [
+              "17345012",
+              "Samuel Gesser"
+            ],
+            [
+              "17334339",
+              "Notre Dame-Siena College of Polomolok"
+            ],
+            [
+              "17332858",
+              "Nigel Shadbolt"
+            ],
+            [
+              "17339607",
+              "The Goddess of Ganymede"
+            ]
+          ]
+        },
+        {
+          "query": "Margaret Atwood remote signature",
+          "target": "17324908",
+          "rank": 1,
+          "seconds": 0.0003489590000000098,
+          "top": [
+            [
+              "17324908",
+              "LongPen"
+            ],
+            [
+              "17325121",
+              "Margaret Woodbury Strong"
+            ],
+            [
+              "17336073",
+              "Margaret Fink"
+            ],
+            [
+              "17339581",
+              "Shimao, Chipwi"
+            ],
+            [
+              "17335592",
+              "Amoene van Haersolte"
+            ],
+            [
+              "17344978",
+              "Motley Theatre Design Group"
+            ],
+            [
+              "17340421",
+              "Annie Baker"
+            ],
+            [
+              "17340829",
+              "Robert Byron, 13th Baron Byron"
+            ],
+            [
+              "17341361",
+              "Baron Tornado Index"
+            ],
+            [
+              "17341911",
+              "Pha Oudom District"
+            ]
+          ]
+        },
+        {
+          "query": "Hubble deep sky survey",
+          "target": "17325025",
+          "rank": 1,
+          "seconds": 0.0004966250000000005,
+          "top": [
+            [
+              "17325025",
+              "Great Observatories Origins Deep Survey"
+            ],
+            [
+              "17332845",
+              "2590 Mour\u00e3o"
+            ],
+            [
+              "17344367",
+              "Ark Acton Academy"
+            ],
+            [
+              "17329612",
+              "Michael Arbuthnot"
+            ],
+            [
+              "17334512",
+              "4432 McGraw-Hill"
+            ],
+            [
+              "17326667",
+              "Ninole Hills"
+            ],
+            [
+              "17330683",
+              "1608 Mu\u00f1oz"
+            ],
+            [
+              "17330042",
+              "Pratt's sign"
+            ],
+            [
+              "17332264",
+              "Swanton, Maryland"
+            ],
+            [
+              "17348158",
+              "Madhu school bus bombing"
+            ]
+          ]
+        },
+        {
+          "query": "cancer information database",
+          "target": "17325030",
+          "rank": 1,
+          "seconds": 0.0004328329999999936,
+          "top": [
+            [
+              "17325030",
+              "Physician Data Query"
+            ],
+            [
+              "17340032",
+              "Cancer Treatment Centers of America Championship at Surprise"
+            ],
+            [
+              "17337559",
+              "Centre for Research on the Epidemiology of Disasters"
+            ],
+            [
+              "17329236",
+              "Francisco Martins Rodrigues"
+            ],
+            [
+              "17329204",
+              "Ernst Bolld\u00e9n"
+            ],
+            [
+              "17348193",
+              "Phil Gee"
+            ],
+            [
+              "17341765",
+              "Sangeen Wali Khan"
+            ],
+            [
+              "17341153",
+              "Artnet"
+            ],
+            [
+              "17336527",
+              "PRO-IP Act"
+            ],
+            [
+              "17341180",
+              "Speaking in Strings"
+            ]
+          ]
+        },
+        {
+          "query": "toy collector philanthropist",
+          "target": "17325121",
+          "rank": 1,
+          "seconds": 0.0002597920000000087,
+          "top": [
+            [
+              "17325121",
+              "Margaret Woodbury Strong"
+            ],
+            [
+              "17341340",
+              "Phillipps"
+            ],
+            [
+              "17339732",
+              "Spud gun"
+            ],
+            [
+              "17325625",
+              "Furryville"
+            ],
+            [
+              "17342824",
+              "Dreamtime (musical)"
+            ],
+            [
+              "17337466",
+              "Graphium weiskei"
+            ],
+            [
+              "17326268",
+              "Army and Navy YMCA"
+            ],
+            [
+              "17341778",
+              "C. Maxwell Stanley"
+            ],
+            [
+              "17341153",
+              "Artnet"
+            ],
+            [
+              "17344129",
+              "Alma Karlin"
+            ]
+          ]
+        },
+        {
+          "query": "Syfy science fiction series",
+          "target": "17325132",
+          "rank": 1,
+          "seconds": 0.0006632910000000103,
+          "top": [
+            [
+              "17325132",
+              "Warehouse 13"
+            ],
+            [
+              "17339607",
+              "The Goddess of Ganymede"
+            ],
+            [
+              "17331056",
+              "Dropship"
+            ],
+            [
+              "17344784",
+              "Martin Hanford"
+            ],
+            [
+              "17337334",
+              "Early Bird (short story)"
+            ],
+            [
+              "17339162",
+              "Woman in the Moon (disambiguation)"
+            ],
+            [
+              "17346038",
+              "Pep, New Mexico"
+            ],
+            [
+              "17328652",
+              "A Golden Anniversary Bibliography of Edgar Rice Burroughs"
+            ],
+            [
+              "17342035",
+              "Singers in the Shadows"
+            ],
+            [
+              "17346283",
+              "S. Darko"
+            ]
+          ]
+        },
+        {
+          "query": "Philippine navy patrol ships",
+          "target": "17325143",
+          "rank": 1,
+          "seconds": 0.00045629199999999703,
+          "top": [
+            [
+              "17325143",
+              "Jacinto-class patrol vessel"
+            ],
+            [
+              "17329552",
+              "Spanish gunboat Marques del Duero"
+            ],
+            [
+              "17332289",
+              "USS PC-1179"
+            ],
+            [
+              "17328928",
+              "Spanish cruiser Isla de Luz\u00f3n"
+            ],
+            [
+              "17337334",
+              "Early Bird (short story)"
+            ],
+            [
+              "17337879",
+              "HMS Euphrates (1866)"
+            ],
+            [
+              "17337951",
+              "HMS Crocodile (1867)"
+            ],
+            [
+              "17338204",
+              "HMS Malabar (1866)"
+            ],
+            [
+              "17339018",
+              "Pyramus (disambiguation)"
+            ],
+            [
+              "17329694",
+              "Wreck Sites of HMS Cerberus and HMS Lark"
+            ]
+          ]
+        },
+        {
+          "query": "HTC mobile phone",
+          "target": "17325181",
+          "rank": 1,
+          "seconds": 0.00032362499999999406,
+          "top": [
+            [
+              "17325181",
+              "HTC Touch Diamond"
+            ],
+            [
+              "17339186",
+              "Loop (mobile)"
+            ],
+            [
+              "17339231",
+              "Frog Mobile"
+            ],
+            [
+              "17334301",
+              "Social photography"
+            ],
+            [
+              "17332785",
+              "WaveMaker"
+            ],
+            [
+              "17328201",
+              "Trifid"
+            ],
+            [
+              "17348610",
+              "Luke Carlin"
+            ],
+            [
+              "17336538",
+              "Postkodmiljon\u00e4ren"
+            ],
+            [
+              "17324736",
+              "An Awfully Big Adventure"
+            ],
+            [
+              "17327014",
+              "Television Preview"
+            ]
+          ]
+        },
+        {
+          "query": "US House office buildings",
+          "target": "17325223",
+          "rank": 1,
+          "seconds": 0.0006784169999999867,
+          "top": [
+            [
+              "17325223",
+              "House Office Building Commission"
+            ],
+            [
+              "17341045",
+              "Francis Malbone House"
+            ],
+            [
+              "17334863",
+              "List of University of Pittsburgh buildings"
+            ],
+            [
+              "17326611",
+              "Benjamin Barker House"
+            ],
+            [
+              "17335534",
+              "Hamilton Hoppin House"
+            ],
+            [
+              "17341119",
+              "Capt. John Mawdsley House"
+            ],
+            [
+              "17335269",
+              "Levi H. Gale House"
+            ],
+            [
+              "17326671",
+              "Charles H. Baldwin House"
+            ],
+            [
+              "17341009",
+              "Lucas\u2013Johnston House"
+            ],
+            [
+              "17347140",
+              "South Carolina State Armory"
+            ]
+          ]
+        },
+        {
+          "query": "Robert Kardashian reality TV",
+          "target": "17325260",
+          "rank": 1,
+          "seconds": 0.00044212499999998767,
+          "top": [
+            [
+              "17325260",
+              "Rob Kardashian"
+            ],
+            [
+              "17329265",
+              "Kris Jenner"
+            ],
+            [
+              "17340829",
+              "Robert Byron, 13th Baron Byron"
+            ],
+            [
+              "17335111",
+              "Robert Dutil"
+            ],
+            [
+              "17333632",
+              "Defiance (EP)"
+            ],
+            [
+              "17344995",
+              "Burn (Defiance EP)"
+            ],
+            [
+              "17346154",
+              "European Tour 1995"
+            ],
+            [
+              "17347758",
+              "Bryan Niven"
+            ],
+            [
+              "17336523",
+              "Descriptive interpretation"
+            ],
+            [
+              "17335370",
+              "Robert Park (American football)"
+            ]
+          ]
+        },
+        {
+          "query": "community near San Francisco airport",
+          "target": "17324704",
+          "rank": 1,
+          "seconds": 0.0008477909999999866,
+          "top": [
+            [
+              "17324704",
+              "Lomita Park, California"
+            ],
+            [
+              "17340630",
+              "List of Aero California destinations"
+            ],
+            [
+              "17335005",
+              "List of community college football programs"
+            ],
+            [
+              "17341012",
+              "List of Volaris destinations"
+            ],
+            [
+              "17336117",
+              "List of ALMA de M\u00e9xico destinations"
+            ],
+            [
+              "17335291",
+              "Kyle Pennington"
+            ],
+            [
+              "17338385",
+              "Joe Rosselli"
+            ],
+            [
+              "17346724",
+              "San Joaqu\u00edn de Flores"
+            ],
+            [
+              "17342287",
+              "1965\u201366 Boston Celtics season"
+            ],
+            [
+              "17338244",
+              "Keith Williams (baseball)"
+            ]
+          ]
+        },
+        {
+          "query": "Norwegian village Senja",
+          "target": "17324672",
+          "rank": 1,
+          "seconds": 0.0005024589999999829,
+          "top": [
+            [
+              "17324672",
+              "Langnes, Troms"
+            ],
+            [
+              "17324835",
+              "Langenes, Vestland"
+            ],
+            [
+              "17324616",
+              "Langnes"
+            ],
+            [
+              "17340385",
+              "Oscar Wergeland"
+            ],
+            [
+              "17338956",
+              "Oslo Package 3"
+            ],
+            [
+              "17339102",
+              "Mathis Olimb"
+            ],
+            [
+              "17329046",
+              "Kjartan Haugen"
+            ],
+            [
+              "17338531",
+              "P\u00e5l Grotnes"
+            ],
+            [
+              "17327776",
+              "Mats Zuccarello"
+            ],
+            [
+              "17345112",
+              "Berkeley Mill Village"
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}
